@@ -1,4 +1,4 @@
-import json, os, sys
+import gzip, json, os, sys
 from collections import defaultdict
 from statistics import mean, stdev
 
@@ -19,7 +19,8 @@ PANELS = [("over", "privacy", "", "", "(a) Overly permissive rule"),
 
 
 def rows(path):
-    with open(path, encoding="utf-8") as f:
+    opener = open if os.path.exists(path) else lambda p, **k: gzip.open(p + ".gz", "rt", **k)
+    with opener(path, encoding="utf-8") as f:
         for ln in f:
             yield json.loads(ln)
 

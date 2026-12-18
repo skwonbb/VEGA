@@ -1,8 +1,8 @@
 # VEGA: Accountable Enforcement of Data Minimization Policies for Conversational Agents
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25385561.svg)](https://doi.org/10.5281/zenodo.25385561)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25385560.svg)](https://doi.org/10.5281/zenodo.25385560)
 
-Code and data for the paper of the same title. The version used in the paper is archived on Zenodo, [doi:10.5281/zenodo.25385561](https://doi.org/10.5281/zenodo.25385561).
+Code and data for the paper of the same title. The repository is archived on Zenodo, [doi:10.5281/zenodo.25385560](https://doi.org/10.5281/zenodo.25385560).
 
 VEGA separates policy generation from enforcement. The user signs a data minimization rule once, and a gateway enforces it on every request with a Groth16 proof over a per-request nonce. The agent side issues a signed receipt for exactly the data it received. The rule commitment, the proof and the receipt are written to an append-only public log, from which any third party can audit every delivery.
 
@@ -134,6 +134,7 @@ Results of the LLM experiments are in `vega-llm/data/runs/`.
 - `expA/profiles/`: the synthetic profiles of the 10 runs of RQ2.
 - `e3/samples.json`: the wearable windows of RQ3.
 - `e6/`: inference results and the adaptive-threshold table.
+- `expA/token_usage.csv`: token counts per model and call type, used for the token-cost figure.
 
 The `score` commands read the SQLite response stores, which are not included because of their size. The scored files contain the same answers.
 

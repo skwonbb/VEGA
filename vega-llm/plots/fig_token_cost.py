@@ -1,3 +1,4 @@
+import csv
 import os
 import sqlite3
 import sys
@@ -16,16 +17,29 @@ AGENT, MINIM = "#cfd3d8", "#b5523b"
 PANELS = os.environ.get("PANELS", "2")
 
 
+def usage(model):
+    tok, n = defaultdict(lambda: [0, 0]), 0
+    path = os.path.join(RUNS, f"{model}.sqlite")
+    if os.path.exists(path):
+        db = sqlite3.connect(path)
+        for key, i, o in db.execute("SELECT key, input_tokens, output_tokens FROM responses"):
+            p = key.split("|")
+            kind = f"ans_{p[1]}" if p[0] == "ans" else p[0]
+            tok[kind][0] += i or 0
+            tok[kind][1] += o or 0
+            n += kind == "reason"
+        db.close()
+    else:
+        with open(os.path.join(RUNS, "token_usage.csv"), encoding="utf-8") as f:
+            for r in csv.DictReader(f):
+                if r["model"] == model:
+                    tok[r["kind"]] = [int(r["input_tokens"]), int(r["output_tokens"])]
+                    n += int(r["calls"]) if r["kind"] == "reason" else 0
+    return tok, n
+
+
 def per_request(model):
-    tok = defaultdict(lambda: [0, 0])
-    db = sqlite3.connect(os.path.join(RUNS, f"{model}.sqlite"))
-    for key, i, o in db.execute("SELECT key, input_tokens, output_tokens FROM responses"):
-        p = key.split("|")
-        kind = f"ans_{p[1]}" if p[0] == "ans" else p[0]
-        tok[kind][0] += i or 0
-        tok[kind][1] += o or 0
-    n = db.execute("SELECT COUNT(*) FROM responses WHERE key LIKE 'reason|%'").fetchone()[0]
-    db.close()
+    tok, n = usage(model)
     pin, pout = PRICE[model]
 
     def part(kinds):
