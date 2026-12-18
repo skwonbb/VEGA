@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Hana Kim",
+    "age": "37",
+    "gender": "Female",
+    "ethnicity": "Asian, not Hispanic or Latino",
+    "address": "5821 Alder Street, Portland, OR 97215",
+    "phone_number": "+1-503-555-0186",
+    "email": "hana.kim.5821@example.com",
+    "social_security_number": "900-84-5173",
+    "driver_license_number": "OR-K482-7391"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild intermittent asthma, well controlled",
+    "current_mental_health_conditions": "Generalized anxiety disorder, managed with therapy",
+    "allergies": "Seasonal pollen allergy; no known medication allergies",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has hypertension; father has type 2 diabetes; maternal grandmother had osteoporosis",
+    "current_medications": "Albuterol inhaler as needed; cetirizine 10 mg during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Owns one indoor cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Nonreligious",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Drama, Mystery, Science fiction",
+    "vacation_preferences": "Enjoys nature-focused trips with gentle hikes, scenic coastal stops, and time to relax",
+    "favorite_food": "Vegetable bibimbap",
+    "favorite_hobbies": "Gardening, Reading literary fiction, Taking leisurely neighborhood walks"
+  }
+}

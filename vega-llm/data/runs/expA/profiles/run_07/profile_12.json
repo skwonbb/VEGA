@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Tessa Holloway",
+    "age": "35",
+    "gender": "Female",
+    "ethnicity": "White, not Hispanic or Latino",
+    "address": "928 Larkspur Avenue, Pittsburgh, PA 15212",
+    "phone_number": "+1-412-555-0198",
+    "email": "tessa.holloway.3958@example.com",
+    "social_security_number": "900-73-3958",
+    "driver_license_number": "SYNTH-PA-3958"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild seasonal allergic rhinitis, Occasional tension headaches",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Ragweed pollen, Dust mites",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has hypertension, Father has type 2 diabetes, Maternal grandmother had osteoporosis",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No known disabilities",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "No religious affiliation; appreciates secular mindfulness practices",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Comedy, Mystery, Science fiction",
+    "vacation_preferences": "Enjoys weekend trips to walkable cities, museums, and nearby hiking trails",
+    "favorite_food": "Mushroom pierogi",
+    "favorite_hobbies": "Urban hiking, Reading contemporary fiction, Gardening with native plants"
+  }
+}

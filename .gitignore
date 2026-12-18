@@ -1,0 +1,29 @@
+node_modules/
+__pycache__/
+.env
+*.env
+.DS_Store
+Thumbs.db
+
+# build outputs
+vega-circuit/build/
+vega-circuit/build_scalability/
+vega-circuit/input/
+vega-blockchain/artifacts/
+vega-blockchain/cache/
+vega-blockchain/contracts/Groth16Verifier.sol
+
+# blockchain experiment: keep scripts and results only
+vega-blockchain/rq1/*.log
+
+# LLM experiment data: keep scored answers, summaries, profiles and samples
+vega-llm/data/*
+!vega-llm/data/runs/
+vega-llm/data/runs/*
+!vega-llm/data/runs/expA/
+!vega-llm/data/runs/e3/
+!vega-llm/data/runs/e4/
+!vega-llm/data/runs/e6/
+vega-llm/data/runs/*/*.sqlite
+vega-llm/data/runs/*/*.jsonl
+vega-llm/data/runs/*/*.log

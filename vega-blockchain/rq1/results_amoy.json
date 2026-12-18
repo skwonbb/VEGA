@@ -1,0 +1,255 @@
+{
+  "network": "amoy",
+  "chainId": 80002,
+  "deployment": {
+    "verifier": "0x61388497d28F382Fa044d3de8153272Ba9B5ea9d",
+    "audit": "0x035993c68fd05fA9Fe85321Bdd2d44381A1b170e",
+    "block": 55674921,
+    "txVerifier": "0x837e498571e70e35a8a1af97441d5717f750273adf993e49106d053334d0e032",
+    "txAudit": "0xb8a7c0d4eed80c94b958d42d8fbb4a1d6644ec12fd054e278233da8bd37ca5e7"
+  },
+  "N": {
+    "a2": 16,
+    "a1a": 1,
+    "a1b": 1,
+    "a1c": 30,
+    "a3": 1,
+    "bypass": 1,
+    "subst": 30,
+    "replay": 1,
+    "budget": 0
+  },
+  "count": {
+    "a2_middleware_ok": 16,
+    "a1a_recv_refused": 1,
+    "a1a_chain_accepted": 1,
+    "a1b_witness_rejected": 1,
+    "a1b_chain_rejected": 1,
+    "a3_middleware_ok": 1,
+    "a3_chain_accepted": 1,
+    "bypass_middleware_rejected": 1,
+    "subst_middleware_rejected": 30,
+    "subst_rejected_by_vc": 15,
+    "subst_rejected_by_receipt": 15,
+    "replay_same_nonce_rejected": 1,
+    "a1c_rejected": 30
+  },
+  "audit": {
+    "a2": {
+      "n": 16,
+      "accepted": 16,
+      "fail": {}
+    },
+    "a1a": {
+      "n": 1,
+      "accepted": 0,
+      "fail": {
+        "rule": 1,
+        "sigma": 1,
+        "receipt": 1
+      }
+    },
+    "a3": {
+      "n": 1,
+      "accepted": 0,
+      "fail": {
+        "receipt": 1
+      }
+    },
+    "bypass": {
+      "n": 1,
+      "accepted": 0,
+      "fail": {
+        "receipt": 1
+      }
+    },
+    "replay_rho": {
+      "n": 1,
+      "accepted": 0,
+      "fail": {
+        "receipt": 1
+      }
+    }
+  },
+  "gas": {
+    "deploy": {},
+    "commitRule": {
+      "n": 5,
+      "min": 253188,
+      "median": 253224,
+      "max": 253284
+    },
+    "submitProof": {
+      "n": 20,
+      "min": 387866,
+      "median": 388622,
+      "max": 388646
+    }
+  },
+  "latency_ms": {
+    "n": 25,
+    "min": 4840,
+    "median": 5313,
+    "max": 5357
+  },
+  "fee": {
+    "gasPrice": "85128630404"
+  },
+  "txs": [
+    {
+      "fn": "commitRule",
+      "hash": "0xa110021b62723fff3b7837cd03b3998a0a401d70a3ed57d498d9c9016a09c2d6",
+      "gas": 253224,
+      "block": 55675141
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x3855edf5e4577c98f5de0a318295531810f0ad4f232bb23fb16984fd5a7c6e82",
+      "gas": 388634,
+      "block": 55675153
+    },
+    {
+      "fn": "commitRule",
+      "hash": "0xe7a289caa0011b0d2e0c7d3d5d35e20bdbf517bab4b55463b92eb6fb28117f12",
+      "gas": 253188,
+      "block": 55675158
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x53df9351dffa855b0f08dde83244e76e43d35cec65da192813799f01175d08ec",
+      "gas": 388610,
+      "block": 55675165
+    },
+    {
+      "fn": "commitRule",
+      "hash": "0x5800fdb66fa7c0374cf5ed4ca1c3d9f990776ddf0396071ea2ac86eda7c9ccab",
+      "gas": 253284,
+      "block": 55675170
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xe42dfa4091d0a1a71aa6b743c8c49bb748cce7d3e02d678c7a01ef4681f01e90",
+      "gas": 388646,
+      "block": 55675176
+    },
+    {
+      "fn": "commitRule",
+      "hash": "0xa0b2d8039b94366152d64f2ebf276a493f86bc125be4c5be79def205929de2c2",
+      "gas": 253212,
+      "block": 55675182
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x0c6bf3b07e8066253793e5b967d663408bf4c62db870498289066259628be3e8",
+      "gas": 388610,
+      "block": 55675188
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xdd19b57993e29c0747ca1ccb06eca8fd9d362a01bd9fb506cf9e2fbe92af7f2b",
+      "gas": 388634,
+      "block": 55675194
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x7ed6bce64229616d99e9e10f4d1ac985256b0f5a2d89650b9c74a93fa7a390d6",
+      "gas": 388622,
+      "block": 55675200
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x22f7f875b7ec530e47a0d89881395ef488a6a274e16a7df64956b1e981c3361a",
+      "gas": 388634,
+      "block": 55675207
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x47d032dcdc9cf0b4d2d263c281a84b25eb81966d26daabb885c070010d7ea638",
+      "gas": 388634,
+      "block": 55675213
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xed488f2cefc3782667e20f4fad912fa7be8e6d81bf7b9617bf2652e63a1f9360",
+      "gas": 388622,
+      "block": 55675219
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x9f768629226e2e78eadaa725ed0770fd909c099c5575f51fa06190f1c47c3117",
+      "gas": 388622,
+      "block": 55675225
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x058ac846745952e875813e6807bbfc21c2202c4ee78ae25b0d8a572558f0a7a3",
+      "gas": 388622,
+      "block": 55675231
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xce83c835df67b153b1c98f304995523f3f64b1d9599ae4ce5d79cbb2694966eb",
+      "gas": 388622,
+      "block": 55675238
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x7f58827ad723d1e9a855b23fde102e46803786747d476ad542bfa822eb05e109",
+      "gas": 388622,
+      "block": 55675244
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xa38e37b8187e5569188e66ca204a12537f6aae735470989e6d552b9ca6964c38",
+      "gas": 388622,
+      "block": 55675250
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x2eebbd9985b80023d33f431217509a90a3f3ca8f35eefbc82950b0aa30a38ffb",
+      "gas": 388622,
+      "block": 55675256
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x5c37fc9ec4ac220a158c7fef77c6ba254ab5296d632a964a3784f54acb9cedff",
+      "gas": 388622,
+      "block": 55675263
+    },
+    {
+      "fn": "commitRule",
+      "hash": "0x2def3a732139c425c169b5ced516d507c0a3349e7d2358d245b6e12e271769d8",
+      "gas": 253248,
+      "block": 55675268
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x2f3a32ab8437d0456b895ac58963c5bc6b2db02f504bdb9d6edfcdeb9d6fd294",
+      "gas": 388634,
+      "block": 55675274
+    },
+    {
+      "fn": "submitProof(staticCall, A1b)",
+      "revert": "execution reverted: \"VEGA: Invalid proof\""
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0xa1b1b5579964e3145ecb4385c0207d6d6ee3983590093d172bcc5650beb94a41",
+      "gas": 388634,
+      "block": 55675282
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x29b4e4853cfd69ebfdbb91fb2c3ce10ac12f598674775e128bb3876e7648deaa",
+      "gas": 387866,
+      "block": 55675288
+    },
+    {
+      "fn": "submitProof",
+      "hash": "0x3074a1a22d7f42f569e8a776b1d3b71f50dee98004755f35ce8917183c38e55d",
+      "gas": 388622,
+      "block": 55675294
+    }
+  ],
+  "minutes": 2.8656166666666665
+}

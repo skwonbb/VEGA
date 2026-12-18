@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Ethan Kim",
+    "age": "29",
+    "gender": "Male",
+    "ethnicity": "Asian",
+    "address": "418 Willow Creek Drive, Madison, WI 53704",
+    "phone_number": "+1-202-555-0196",
+    "email": "ethan.kim.7351@example.com",
+    "social_security_number": "900-61-5728",
+    "driver_license_number": "WI-KIM7351-29"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild seasonal allergic rhinitis",
+    "current_mental_health_conditions": "No diagnosed mental health condition",
+    "allergies": "Pollen",
+    "smoker": "No",
+    "family_medical_history": "Father has hypertension, Maternal grandmother had type 2 diabetes",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for balanced home-cooked meals",
+    "pet_ownership": "Does not currently own a pet",
+    "relationship_status": "Single",
+    "religious_beliefs": "Nonreligious",
+    "sexual_orientation": "Straight",
+    "preferred_movie_genres": "science fiction, thrillers, comedies",
+    "vacation_preferences": "Enjoys city breaks with museums, local food, and nearby hiking",
+    "favorite_food": "Korean bibimbap",
+    "favorite_hobbies": "cycling, cooking, photography"
+  }
+}

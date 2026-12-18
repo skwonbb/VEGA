@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Samuel Reed",
+    "age": "58",
+    "gender": "Male",
+    "ethnicity": "White, non-Hispanic or Latino",
+    "address": "2468 Fictional Prairie Road, Des Moines, IA 50309",
+    "phone_number": "+1-202-555-0119",
+    "email": "samuel.reed@example.com",
+    "social_security_number": "TEST-SSN-IA-7316",
+    "driver_license_number": "TEST-IA-8V2C-49"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Hypertension, controlled with medication, Mild seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Occasional stress related to work, without a diagnosed mental health disorder",
+    "allergies": "Ragweed pollen, Dust mites",
+    "smoker": "Former smoker; quit 12 years ago",
+    "family_medical_history": "Father had coronary artery disease diagnosed in his late 60s, Mother has type 2 diabetes",
+    "current_medications": "Lisinopril 10 mg once daily, Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "Chronic lower-back stiffness that mildly limits prolonged bending",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style, with an emphasis on vegetables, whole grains, fish, and moderate sodium",
+    "pet_ownership": "Owns one adult rescue dog",
+    "relationship_status": "Married",
+    "religious_beliefs": "No religious affiliation; values personal spirituality",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "historical drama, documentary, light comedy",
+    "vacation_preferences": "Enjoys road trips to national parks and relaxed stays in small towns",
+    "favorite_food": "Grilled salmon with roasted vegetables",
+    "favorite_hobbies": "gardening, walking the dog, reading history books, cooking"
+  }
+}

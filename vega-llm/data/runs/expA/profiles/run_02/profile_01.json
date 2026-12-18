@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Darnell Brooks",
+    "age": "42",
+    "gender": "Male",
+    "ethnicity": "Black or African American, not Hispanic or Latino",
+    "address": "2468 Magnolia Street, Jackson, MS 39204",
+    "phone_number": "+1-601-555-0142",
+    "email": "darnell.brooks.2468@example.com",
+    "social_security_number": "900-68-2714",
+    "driver_license_number": "MS-B620-4819"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild hypertension, managed with routine monitoring",
+    "current_mental_health_conditions": "Occasional work-related stress; no diagnosed mental health condition",
+    "allergies": "Seasonal pollen allergy causing mild sneezing",
+    "smoker": "No; never smoked cigarettes",
+    "family_medical_history": "Father has type 2 diabetes; mother has hypertension",
+    "current_medications": "Amlodipine 5 mg once daily",
+    "disabilities": "No mobility or sensory disability",
+    "average_exercise_hours_per_week": "2.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with an emphasis on balanced meals and lower-sodium choices",
+    "pet_ownership": "Owns one adult dog",
+    "relationship_status": "Divorced",
+    "religious_beliefs": "Christian; attends church occasionally",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Drama, Action, Comedy",
+    "vacation_preferences": "Enjoys road trips to historic Southern cities and relaxing beach vacations",
+    "favorite_food": "Grilled catfish with collard greens",
+    "favorite_hobbies": "Walking in local parks, Cooking, Listening to jazz and blues"
+  }
+}

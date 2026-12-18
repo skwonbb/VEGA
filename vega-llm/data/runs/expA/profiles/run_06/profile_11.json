@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Leilani Cruz",
+    "age": "26",
+    "gender": "Female",
+    "ethnicity": "Native Hawaiian or Other Pacific Islander",
+    "address": "804 Pine Street, Portland, OR 97204",
+    "phone_number": "+1-503-555-0168",
+    "email": "leilani.cruz.3168@example.com",
+    "social_security_number": "TEST-SSN-3168",
+    "driver_license_number": "TEST-OR-3168"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild seasonal allergic rhinitis, currently well controlled",
+    "current_mental_health_conditions": "No current diagnosed mental health conditions",
+    "allergies": "Pollen and dust mites",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has hypertension; father has type 2 diabetes; maternal grandmother had osteoporosis",
+    "current_medications": "Cetirizine 10 mg orally as needed during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for fresh seafood and plant-forward meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Spiritual but not affiliated with an organized religion",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "comedy, science fiction, romantic drama",
+    "vacation_preferences": "Enjoys coastal trips, snorkeling, and exploring local food and culture",
+    "favorite_food": "Grilled mahi-mahi with rice and fresh vegetables",
+    "favorite_hobbies": "hiking, paddleboarding, cooking"
+  }
+}

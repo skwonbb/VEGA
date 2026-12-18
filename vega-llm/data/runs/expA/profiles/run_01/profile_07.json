@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Keiko Tanaka",
+    "age": "58",
+    "gender": "Female",
+    "ethnicity": "Native Hawaiian and Other Pacific Islander, not Hispanic or Latino",
+    "address": "4827 Kapiolani Boulevard, Honolulu, HI 96816",
+    "phone_number": "+1-808-555-0126",
+    "email": "keiko.tanaka.6384@example.com",
+    "social_security_number": "900-46-7283",
+    "driver_license_number": "HI-TANAKA-638427"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild hypertension, controlled with medication, Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Pollen, Dust mites",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Father had coronary artery disease",
+    "current_medications": "Lisinopril 10 mg once daily, Cetirizine 10 mg as needed",
+    "disabilities": "Corrected vision requiring prescription glasses",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Pescatarian, with an emphasis on vegetables and whole grains",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Practices Buddhism",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Drama, Documentary, Comedy",
+    "vacation_preferences": "Enjoys cultural trips and relaxing beach stays, especially in places with local food and easy walking trails",
+    "favorite_food": "Grilled mahi-mahi with rice and sautéed greens",
+    "favorite_hobbies": "Gardening, Swimming, Cooking Hawaiian and Japanese dishes"
+  }
+}

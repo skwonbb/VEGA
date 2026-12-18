@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Amina Hassan",
+    "age": "55",
+    "gender": "Female",
+    "ethnicity": "Black or African American",
+    "address": "927 Maplewood Avenue, Baltimore, MD 21201",
+    "phone_number": "+1-410-555-0186",
+    "email": "amina.hassan.4186@example.com",
+    "social_security_number": "900-47-4186",
+    "driver_license_number": "SYN-MD-HASA4186"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Essential hypertension, well controlled, Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder, mild and stable",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother had type 2 diabetes and hypertension, Father had coronary artery disease",
+    "current_medications": "{'name': 'Lisinopril', 'dose': '10 mg', 'frequency': 'Once daily'}, {'name': 'Cetirizine', 'dose': '10 mg', 'frequency': 'Once daily during allergy season'}",
+    "disabilities": "No mobility limitations; uses prescription reading glasses",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style diet with plenty of vegetables, beans, whole grains, and fish",
+    "pet_ownership": "Owns one adult cat",
+    "relationship_status": "Divorced",
+    "religious_beliefs": "Practices Christianity and attends church regularly",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Drama, Mystery, Historical fiction",
+    "vacation_preferences": "Enjoys relaxed coastal trips, historic sites, and local food experiences",
+    "favorite_food": "Jollof rice with grilled fish",
+    "favorite_hobbies": "Gardening, Reading historical novels, Walking in local parks"
+  }
+}

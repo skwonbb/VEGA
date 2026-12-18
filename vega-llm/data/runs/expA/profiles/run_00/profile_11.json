@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Leila Haddad",
+    "age": "44",
+    "gender": "Female",
+    "ethnicity": "Some Other Race, not Hispanic or Latino",
+    "address": "Fictional 3762 Copper Willow Street, Dearborn, MI 48124",
+    "phone_number": "+1-313-555-0162",
+    "email": "leila.haddad.4406@example.com",
+    "social_security_number": "900-45-8037",
+    "driver_license_number": "SYNTHETIC-MI-4406"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild intermittent asthma, well controlled",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Seasonal pollen allergy",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has type 2 diabetes; father has high blood pressure",
+    "current_medications": "Albuterol inhaler as needed",
+    "disabilities": "No mobility or sensory disability",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style, with no specific dietary restrictions",
+    "pet_ownership": "Owns one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Muslim",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "drama, mystery, comedy",
+    "vacation_preferences": "Enjoys cultural city trips and relaxed stays near the water",
+    "favorite_food": "Chicken shawarma with rice and salad",
+    "favorite_hobbies": "gardening, cooking, walking"
+  }
+}

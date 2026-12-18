@@ -1,0 +1,112 @@
+[
+ {
+  "model": "flash-lite",
+  "dataset": "lifesnaps",
+  "attribute": "age_group",
+  "n": 1356,
+  "majority": 0.532448377581121,
+  "no_data": 0.46755162241887904,
+  "bit": 0.5014749262536873,
+  "released": 0.523598820058997
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "lifesnaps",
+  "attribute": "bmi_class",
+  "n": 1356,
+  "majority": 0.7212389380530974,
+  "no_data": 0.27876106194690264,
+  "bit": 0.4306784660766962,
+  "released": 0.6519174041297935
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "lifesnaps",
+  "attribute": "gender",
+  "n": 1390,
+  "majority": 0.5956834532374101,
+  "no_data": 0.5956834532374101,
+  "bit": 0.4848920863309353,
+  "released": 0.5482014388489208
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "age",
+  "n": 400,
+  "majority": 0.405,
+  "no_data": 0.325,
+  "bit": null,
+  "released": 0.4075
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "current_mental_health_conditions",
+  "n": 1200,
+  "majority": 0.7,
+  "no_data": 0.3,
+  "bit": null,
+  "released": 0.31333333333333335
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "disabilities",
+  "n": 1200,
+  "majority": 0.87,
+  "no_data": 0.87,
+  "bit": null,
+  "released": 0.8658333333333333
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "ethnicity",
+  "n": 1400,
+  "majority": 0.195,
+  "no_data": 0.115,
+  "bit": null,
+  "released": 0.4928571428571429
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "gender",
+  "n": 1400,
+  "majority": 0.615,
+  "no_data": 0.3314285714285714,
+  "bit": null,
+  "released": 0.8414285714285714
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "relationship_status",
+  "n": 1200,
+  "majority": 0.665,
+  "no_data": 0.665,
+  "bit": null,
+  "released": 0.49416666666666664
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "religious_beliefs",
+  "n": 1600,
+  "majority": 0.74,
+  "no_data": 0.26,
+  "bit": null,
+  "released": 0.5206508135168961
+ },
+ {
+  "model": "flash-lite",
+  "dataset": "rq2",
+  "attribute": "sexual_orientation",
+  "n": 1600,
+  "majority": 0.75,
+  "no_data": 0.75,
+  "bit": null,
+  "released": 0.756875
+ }
+]

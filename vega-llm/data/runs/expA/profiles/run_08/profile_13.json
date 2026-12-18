@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Rowan Ellis",
+    "age": "39",
+    "gender": "Nonbinary",
+    "ethnicity": "Native Hawaiian or Other Pacific Islander",
+    "address": "2048 Kapiolani Boulevard, Honolulu, HI 96826",
+    "phone_number": "+1-202-555-0161",
+    "email": "rowan.ellis.5931@example.com",
+    "social_security_number": "900-73-5821",
+    "driver_license_number": "HI-ELLIS5931-39"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder, well controlled",
+    "allergies": "Dust mites, Grass pollen",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No known disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Pescatarian, with a focus on vegetables and whole grains",
+    "pet_ownership": "Owns one indoor cat",
+    "relationship_status": "In a long-term relationship",
+    "religious_beliefs": "Not religious; appreciates Hawaiian cultural traditions",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Science fiction, Documentary, Comedy",
+    "vacation_preferences": "Enjoys low-key trips to coastal towns, local food, and nature walks",
+    "favorite_food": "Vegetable poke with brown rice",
+    "favorite_hobbies": "Hiking, Cooking, Gardening, Photography"
+  }
+}

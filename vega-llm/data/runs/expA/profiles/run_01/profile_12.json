@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Ethan Yazzie",
+    "age": "33",
+    "gender": "Male",
+    "ethnicity": "American Indian and Alaska Native, not Hispanic or Latino",
+    "address": "917 Copper Canyon Drive, Flagstaff, AZ 86001",
+    "phone_number": "+1-928-555-0140",
+    "email": "ethan.yazzie.4073@example.com",
+    "social_security_number": "900-27-4068",
+    "driver_license_number": "AZ-YAZZIE-407326"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "No diagnosed mental health conditions",
+    "allergies": "Pollen",
+    "smoker": "No",
+    "family_medical_history": "Type 2 diabetes in a maternal grandparent",
+    "current_medications": "Cetirizine 10 mg as needed for seasonal allergies",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for locally sourced foods",
+    "pet_ownership": "Has one medium-sized dog",
+    "relationship_status": "Single",
+    "religious_beliefs": "Raised with Diné cultural traditions; not regularly affiliated with a formal religious institution",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Western, Documentary, Science fiction",
+    "vacation_preferences": "Enjoys road trips to national parks, scenic hikes, and visits to cultural heritage sites",
+    "favorite_food": "Green chile stew",
+    "favorite_hobbies": "Hiking, Landscape photography, Cooking"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Avery Thompson",
+    "age": "51",
+    "gender": "Nonbinary",
+    "ethnicity": "American Indian or Alaska Native",
+    "address": "427 Cedar Ridge Avenue, Billings, MT 59101",
+    "phone_number": "+1-406-555-0176",
+    "email": "avery.thompson.6384@example.com",
+    "social_security_number": "900-91-6384",
+    "driver_license_number": "MT-SYN-6384"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild hypertension, Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder, currently managed",
+    "allergies": "Ragweed pollen, Penicillin",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Lisinopril 10 mg daily, Cetirizine 10 mg as needed",
+    "disabilities": "Mild bilateral hearing loss",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style, with an emphasis on vegetables, whole grains, and low-sodium meals",
+    "pet_ownership": "Owns one adopted senior dog",
+    "relationship_status": "Divorced and currently single",
+    "religious_beliefs": "Not affiliated with an organized religion; values personal spirituality",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Drama, Documentary, Science fiction",
+    "vacation_preferences": "Prefers road trips to national parks, scenic landscapes, and culturally significant sites",
+    "favorite_food": "Three-bean chili with roasted vegetables",
+    "favorite_hobbies": "Hiking, Gardening, Reading historical fiction"
+  }
+}

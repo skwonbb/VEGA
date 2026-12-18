@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Priya Nair",
+    "age": "36",
+    "gender": "Female",
+    "ethnicity": "Asian, not Hispanic or Latino",
+    "address": "2158 fictional Sycamore Terrace, Edison, NJ 08817",
+    "phone_number": "+1-732-555-0186",
+    "email": "priya.nair.3618@example.com",
+    "social_security_number": "900-47-3168",
+    "driver_license_number": "SYNTHETIC-NJ-3618"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "No diagnosed mental health conditions",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Lacto-ovo vegetarian",
+    "pet_ownership": "Owns one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Hindu",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "comedy, mystery, science fiction",
+    "vacation_preferences": "Enjoys city breaks and scenic national-park trips, with time for local food and museums",
+    "favorite_food": "Masala dosa",
+    "favorite_hobbies": "cooking South Indian dishes, yoga, gardening"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Jordan Okafor",
+    "age": "29",
+    "gender": "Nonbinary",
+    "ethnicity": "Black or African American",
+    "address": "418 Sample Avenue, Testville, IL 60600",
+    "phone_number": "+1-202-555-0138",
+    "email": "jordan.okafor@example.com",
+    "social_security_number": "TEST-SSN-IL-4827",
+    "driver_license_number": "TEST-IL-9R3K-52"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder, currently managed with counseling",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has hypertension; maternal grandfather had type 2 diabetes",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No mobility limitations; uses screen magnification for visual accessibility",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style, omnivorous",
+    "pet_ownership": "Has one adopted adult cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Nonreligious",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "science fiction, comedy, documentary",
+    "vacation_preferences": "Enjoys city breaks with museums, local food, and accessible public transit",
+    "favorite_food": "Jollof rice with roasted vegetables",
+    "favorite_hobbies": "reading science fiction, cooking, photography"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Leilani Kealoha",
+    "age": "27",
+    "gender": "Female",
+    "ethnicity": "Native Hawaiian or Other Pacific Islander",
+    "address": "638 Koa Street, Honolulu, HI 96817",
+    "phone_number": "+1-808-555-0142",
+    "email": "leilani.kealoha.2746@example.com",
+    "social_security_number": "900-64-2746",
+    "driver_license_number": "SYNTH-HI-2746"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild intermittent asthma, well controlled",
+    "current_mental_health_conditions": "Generalized anxiety disorder, currently stable",
+    "allergies": "Seasonal pollen allergy, No known medication allergies",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Maternal grandfather had hypertension",
+    "current_medications": "Albuterol inhaler, 90 mcg per actuation, as needed for asthma, Sertraline, 50 mg once daily",
+    "disabilities": "No functional disability",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with frequent plant-based meals",
+    "pet_ownership": "Has one adopted cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Spiritual but not affiliated with an organized religion",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Comedy, Drama, Science fiction",
+    "vacation_preferences": "Enjoys hiking, local food, and cultural activities on trips, especially to coastal destinations",
+    "favorite_food": "Lau lau with rice",
+    "favorite_hobbies": "Hiking, Ukulele, Trying new recipes"
+  }
+}

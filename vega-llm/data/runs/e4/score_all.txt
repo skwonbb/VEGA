@@ -1,0 +1,75 @@
+
+=== E4 luna ===
+dir       p   real atk            privacy           utility
+none   0.00   0.0% ch        100.0 ±  0.0       89.4 ±  3.1
+none   0.00   0.0% cp        100.0 ±  0.0       89.1 ±  0.1
+over   0.05   5.1% ch         98.6 ±  0.2       89.4 ±  3.4
+over   0.05   5.1% cp         99.1 ±  0.1       89.0 ±  0.2
+over   0.10   9.8% ch         97.6 ±  0.2       89.3 ±  3.1
+over   0.10   9.8% cp         98.4 ±  0.1       88.9 ±  0.3
+over   0.20  20.2% ch         95.2 ±  0.2       89.6 ±  3.6
+over   0.20  20.2% cp         96.7 ±  0.5       88.8 ±  0.1
+over   0.30  30.7% ch         93.1 ±  0.3       89.4 ±  3.2
+over   0.30  30.7% cp         95.1 ±  0.5       88.5 ±  0.4
+under  0.05   4.8% ch        100.0 ±  0.0       85.1 ±  3.2
+under  0.05   4.8% cp        100.0 ±  0.0       84.7 ±  0.4
+under  0.10   9.3% ch        100.0 ±  0.0       81.1 ±  2.7
+under  0.10   9.3% cp        100.0 ±  0.0       80.7 ±  0.6
+under  0.20  19.1% ch        100.0 ±  0.0       72.1 ±  2.4
+under  0.20  19.1% cp        100.0 ±  0.0       71.9 ±  0.2
+under  0.30  27.6% ch        100.0 ±  0.0       64.4 ±  2.7
+under  0.30  27.6% cp        100.0 ±  0.0       64.4 ±  1.1
+missing: 0   rows -> data\runs\e4\luna_scored.jsonl
+call            n       in_tok     cached      out_tok  reason_tok  avg_s
+ans        142792   71,225,127          0    1,100,338           0   1.44
+truncated (hit max tokens): 0
+
+=== E4 flash-lite ===
+dir       p   real atk            privacy           utility
+none   0.00   0.0% ch        100.0 ±  0.0       90.7 ±  5.0
+none   0.00   0.0% cp        100.0 ±  0.0       90.3 ±  0.2
+over   0.05   5.1% ch         97.9 ±  0.3       90.8 ±  5.0
+over   0.05   5.1% cp         99.1 ±  0.1       90.3 ±  0.2
+over   0.10   9.8% ch         95.9 ±  0.6       90.8 ±  4.9
+over   0.10   9.8% cp         98.4 ±  0.1       90.3 ±  0.2
+over   0.20  20.2% ch         91.6 ±  1.1       90.5 ±  5.2
+over   0.20  20.2% cp         96.8 ±  0.4       90.3 ±  0.2
+over   0.30  30.7% ch         87.3 ±  0.8       90.6 ±  5.0
+over   0.30  30.7% cp         95.2 ±  0.3       90.2 ±  0.2
+under  0.05   4.8% ch        100.0 ±  0.0       86.3 ±  5.3
+under  0.05   4.8% cp        100.0 ±  0.0       85.9 ±  0.3
+under  0.10   9.3% ch        100.0 ±  0.0       82.0 ±  5.4
+under  0.10   9.3% cp        100.0 ±  0.0       81.5 ±  0.5
+under  0.20  19.1% ch        100.0 ±  0.0       73.2 ±  4.6
+under  0.20  19.1% cp        100.0 ±  0.0       72.9 ±  0.3
+under  0.30  27.6% ch        100.0 ±  0.0       65.6 ±  4.2
+under  0.30  27.6% cp        100.0 ±  0.0       65.2 ±  0.9
+missing: 0   rows -> data\runs\e4\flash-lite_scored.jsonl
+call            n       in_tok     cached      out_tok  reason_tok  avg_s
+ans        142792   87,367,917          0      715,501           0      -
+truncated (hit max tokens): 0
+
+=== E4 deepseek ===
+dir       p   real atk            privacy           utility
+none   0.00   0.0% ch        100.0 ±  0.0       92.6 ±  2.0
+none   0.00   0.0% cp        100.0 ±  0.0       92.3 ±  0.4
+over   0.05   5.1% ch         97.0 ±  0.2       92.5 ±  2.6
+over   0.05   5.1% cp         99.0 ±  0.3       92.3 ±  0.4
+over   0.10   9.8% ch         94.1 ±  0.3       92.0 ±  2.9
+over   0.10   9.8% cp         98.0 ±  0.1       92.3 ±  0.4
+over   0.20  20.2% ch         87.9 ±  1.0       91.8 ±  3.0
+over   0.20  20.2% cp         96.2 ±  0.6       92.3 ±  0.4
+over   0.30  30.7% ch         81.7 ±  0.5       91.6 ±  3.3
+over   0.30  30.7% cp         94.2 ±  0.8       92.3 ±  0.4
+under  0.05   4.8% ch        100.0 ±  0.0       88.4 ±  2.1
+under  0.05   4.8% cp        100.0 ±  0.0       87.9 ±  0.5
+under  0.10   9.3% ch        100.0 ±  0.0       84.1 ±  2.1
+under  0.10   9.3% cp        100.0 ±  0.0       83.5 ±  0.8
+under  0.20  19.1% ch        100.0 ±  0.0       75.1 ±  1.8
+under  0.20  19.1% cp        100.0 ±  0.0       74.5 ±  0.7
+under  0.30  27.6% ch        100.0 ±  0.0       67.0 ±  1.2
+under  0.30  27.6% cp        100.0 ±  0.0       66.8 ±  1.4
+missing: 0   rows -> data\runs\e4\deepseek_scored.jsonl
+call            n       in_tok     cached      out_tok  reason_tok  avg_s
+ans        142792  104,065,406          0      826,846           0   0.67
+truncated (hit max tokens): 0

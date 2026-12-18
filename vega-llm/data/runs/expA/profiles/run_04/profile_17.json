@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Aaliyah Patel",
+    "age": "35",
+    "gender": "Female",
+    "ethnicity": "Asian",
+    "address": "2847 Fictional Magnolia Avenue, Charlotte, NC 28202",
+    "phone_number": "+1-202-555-0182",
+    "email": "aaliyah.patel@example.com",
+    "social_security_number": "078-05-1120",
+    "driver_license_number": "TEST-NC-5J8R-36"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Mild generalized anxiety disorder",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Maternal grandfather had hypertension",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No mobility limitations; uses prescription glasses for nearsightedness",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Does not own a pet",
+    "relationship_status": "Single",
+    "religious_beliefs": "Hindu",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Comedy, Mystery, Science fiction",
+    "vacation_preferences": "Enjoys city breaks, cultural attractions, and scenic nature walks",
+    "favorite_food": "Vegetable biryani",
+    "favorite_hobbies": "Reading novels, Cooking, Yoga, Visiting museums"
+  }
+}

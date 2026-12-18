@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Daniela Morales",
+    "age": "46",
+    "gender": "Female",
+    "ethnicity": "Hispanic or Latino",
+    "address": "903 Cedar Park Avenue, San Antonio, TX 78212",
+    "phone_number": "+1-210-555-0162",
+    "email": "daniela.morales.5831@example.com",
+    "social_security_number": "900-45-5831",
+    "driver_license_number": "TX-MOR-5831-7264"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild seasonal allergic rhinitis",
+    "current_mental_health_conditions": "No diagnosed mental health conditions",
+    "allergies": "Ragweed pollen",
+    "smoker": "Never smoked",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Divorced",
+    "religious_beliefs": "Catholic",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "comedy, drama, mystery",
+    "vacation_preferences": "Enjoys road trips to national parks and visits to historic towns",
+    "favorite_food": "Chicken enchiladas with salsa verde",
+    "favorite_hobbies": "gardening, walking on local trails, trying new recipes"
+  }
+}

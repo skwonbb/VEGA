@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Kwame Mensah",
+    "age": "28",
+    "gender": "Male",
+    "ethnicity": "Black or African American, not Hispanic or Latino",
+    "address": "3726 Stonebridge Court, Atlanta, GA 30318",
+    "phone_number": "+1-404-555-0129",
+    "email": "kwame.mensah.3726@example.com",
+    "social_security_number": "900-48-2631",
+    "driver_license_number": "GA-M482-6391"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has hypertension; maternal grandfather had type 2 diabetes",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No mobility or sensory limitations",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Christian, attends church occasionally",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "science fiction, comedy, drama",
+    "vacation_preferences": "Enjoys city breaks and coastal trips, especially places with local food and live music",
+    "favorite_food": "Jollof rice with grilled chicken",
+    "favorite_hobbies": "playing basketball, cooking, listening to live music"
+  }
+}

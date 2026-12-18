@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Jordan Kim",
+    "age": "42",
+    "gender": "Male",
+    "ethnicity": "Not Hispanic or Latino; Asian",
+    "address": "731 Fictional Harbor Way, Portland, OR 97205",
+    "phone_number": "+1-503-555-0182",
+    "email": "jordan.kim.6384@example.com",
+    "social_security_number": "900-63-8421",
+    "driver_license_number": "ORX6384217"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild intermittent asthma",
+    "current_mental_health_conditions": "Generalized anxiety disorder, well managed",
+    "allergies": "Pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Albuterol inhaler as needed",
+    "disabilities": "No mobility or sensory limitations",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Nonreligious",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Science fiction, Drama, Documentary",
+    "vacation_preferences": "Enjoys city trips with museums, local food, and nearby nature walks",
+    "favorite_food": "Bibimbap",
+    "favorite_hobbies": "Hiking, Cooking, Photography"
+  }
+}

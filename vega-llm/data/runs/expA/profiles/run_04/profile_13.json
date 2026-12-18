@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Nia Washington",
+    "age": "24",
+    "gender": "Female",
+    "ethnicity": "American Indian or Alaska Native",
+    "address": "742 Fictional Sagebrush Road, Tulsa, OK 74104",
+    "phone_number": "+1-202-555-0123",
+    "email": "nia.washington@example.com",
+    "social_security_number": "TEST-SSN-OK-6042",
+    "driver_license_number": "TEST-OK-3W9F-72"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder",
+    "allergies": "Ragweed pollen",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Maternal grandfather had hypertension",
+    "current_medications": "Cetirizine 10 mg as needed for allergies, Sertraline 50 mg daily",
+    "disabilities": "Mild color vision deficiency",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a focus on home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "No religious affiliation; values personal spirituality",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Drama, Comedy, Science fiction",
+    "vacation_preferences": "Enjoys quiet nature trips, especially cabin stays near lakes or hiking trails",
+    "favorite_food": "Vegetable enchiladas",
+    "favorite_hobbies": "Hiking, Reading contemporary fiction, Trying new recipes"
+  }
+}

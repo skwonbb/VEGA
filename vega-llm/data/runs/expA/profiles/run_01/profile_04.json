@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Jordan Ellis",
+    "age": "37",
+    "gender": "Nonbinary",
+    "ethnicity": "American Indian and Alaska Native, not Hispanic or Latino",
+    "address": "5218 Cedar Ridge Avenue, Tulsa, OK 74103",
+    "phone_number": "+1-918-555-0147",
+    "email": "jordan.ellis.2749@example.com",
+    "social_security_number": "000-00-0000",
+    "driver_license_number": "TEST-OK-ELLIS-2749"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild intermittent asthma",
+    "current_mental_health_conditions": "Generalized anxiety disorder",
+    "allergies": "Penicillin",
+    "smoker": "No",
+    "family_medical_history": "Type 2 diabetes in mother, Hypertension in father",
+    "current_medications": "Albuterol inhaler as needed, Sertraline 50 mg daily",
+    "disabilities": "No mobility limitations; uses corrective lenses for nearsightedness",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Owns one adopted adult cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "Nonreligious, with an interest in Indigenous cultural traditions",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "comedy, science fiction, documentary",
+    "vacation_preferences": "Enjoys road trips to national parks and culturally significant sites, with time for hiking and local food",
+    "favorite_food": "Three Sisters stew with beans, corn, and squash",
+    "favorite_hobbies": "gardening, easy hiking, reading science fiction"
+  }
+}

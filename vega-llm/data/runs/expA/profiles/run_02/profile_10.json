@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Imani Caldwell",
+    "age": "55",
+    "gender": "Female",
+    "ethnicity": "Black or African American, not Hispanic or Latino",
+    "address": "6158 Maple Hollow Road, Charlotte, NC 28216",
+    "phone_number": "+1-202-555-0173",
+    "email": "imani.caldwell.6158@example.com",
+    "social_security_number": "900-54-7382",
+    "driver_license_number": "NC-C615-8274"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Hypertension, Osteoarthritis in both knees",
+    "current_mental_health_conditions": "Generalized anxiety disorder",
+    "allergies": "Penicillin",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Father had coronary artery disease",
+    "current_medications": "Amlodipine 5 mg once daily, Acetaminophen 500 mg as needed for knee pain",
+    "disabilities": "Mobility limitation when knee pain flares",
+    "average_exercise_hours_per_week": "2.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "DASH-style, lower-sodium diet with plenty of vegetables, beans, and whole grains",
+    "pet_ownership": "Has one adult rescue cat",
+    "relationship_status": "Divorced",
+    "religious_beliefs": "Christian, attends church occasionally",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "drama, comedy, historical films",
+    "vacation_preferences": "Enjoys relaxed, accessible trips to coastal towns with scenic drives and comfortable places to stay",
+    "favorite_food": "Baked salmon with collard greens and brown rice",
+    "favorite_hobbies": "gardening in raised beds, reading contemporary fiction, listening to gospel and soul music"
+  }
+}

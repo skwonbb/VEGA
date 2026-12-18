@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Anika Desai",
+    "age": "32",
+    "gender": "Female",
+    "ethnicity": "Asian, not Hispanic or Latino",
+    "address": "1936 Briarwood Drive, Edison, NJ 08817",
+    "phone_number": "+1-732-555-0164",
+    "email": "anika.desai.1936@example.com",
+    "social_security_number": "SYNTHETIC-NOT-VALID",
+    "driver_license_number": "SYNTHETIC-NOT-VALID"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Pollen, Dust mites",
+    "smoker": "No",
+    "family_medical_history": "Mother has hypertension, Father has type 2 diabetes",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No mobility or sensory limitations; uses corrective lenses for nearsightedness",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Has one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Hindu",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Drama, Comedy, Mystery",
+    "vacation_preferences": "Enjoys city trips, cultural sites, and occasional beach vacations",
+    "favorite_food": "Vegetable biryani",
+    "favorite_hobbies": "Yoga, Reading novels, Trying new recipes"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "network": "hardhat",
+  "chainId": 31337,
+  "deployment": {
+    "verifier": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+    "audit": "0xe7f1725E7734CE288F8367e1Bb143E90bb3F0512",
+    "block": 1,
+    "txVerifier": "0x6b057d20933fc11adaca03f08ae834b1782dcc80dbe8ca1c147afd56d924850d",
+    "txAudit": "0xf54eae74d0485fb3332e509a69e19d36f62832e907991a7d7ab2d8f29b79167a"
+  },
+  "N": {
+    "a2": 500,
+    "a1a": 334,
+    "a1b": 333,
+    "a1c": 333,
+    "a3": 1000,
+    "bypass": 500,
+    "subst": 500,
+    "replay": 100,
+    "budget": 100
+  },
+  "count": {
+    "a2_middleware_ok": 500,
+    "a1a_recv_refused": 334,
+    "a1a_chain_accepted": 334,
+    "a1b_witness_rejected": 333,
+    "a1b_chain_rejected": 333,
+    "a3_middleware_ok": 1000,
+    "a3_chain_accepted": 1000,
+    "bypass_middleware_rejected": 500,
+    "subst_middleware_rejected": 500,
+    "subst_rejected_by_vc": 250,
+    "subst_rejected_by_receipt": 250,
+    "replay_same_nonce_rejected": 100,
+    "budget_issued": 300,
+    "budget_recv_refused_budget": 200,
+    "budget_lie_receipt_issued": 100,
+    "a1c_rejected": 333
+  },
+  "audit": {
+    "a2": {
+      "n": 500,
+      "accepted": 500,
+      "fail": {}
+    },
+    "a1a": {
+      "n": 334,
+      "accepted": 0,
+      "fail": {
+        "rule": 167,
+        "sigma": 334,
+        "receipt": 334
+      }
+    },
+    "a3": {
+      "n": 1000,
+      "accepted": 0,
+      "fail": {
+        "receipt": 1000
+      }
+    },
+    "bypass": {
+      "n": 500,
+      "accepted": 0,
+      "fail": {
+        "receipt": 500
+      }
+    },
+    "replay_rho": {
+      "n": 100,
+      "accepted": 0,
+      "fail": {
+        "receipt": 100
+      }
+    },
+    "budget_ok": {
+      "n": 300,
+      "accepted": 300,
+      "fail": {}
+    },
+    "budget_lie": {
+      "n": 100,
+      "accepted": 0,
+      "fail": {
+        "receipt": 100
+      }
+    }
+  },
+  "gas": {
+    "deploy": {
+      "verifier": 390225,
+      "audit": 891463
+    },
+    "commitRule": {
+      "n": 1034,
+      "min": 235476,
+      "median": 235608,
+      "max": 252684
+    },
+    "submitProof": {
+      "n": 2834,
+      "min": 267108,
+      "median": 267912,
+      "max": 285036
+    }
+  },
+  "latency_ms": {
+    "n": 3868,
+    "min": 1,
+    "median": 6,
+    "max": 51
+  },
+  "fee": null,
+  "minutes": 37.19103333333333
+}

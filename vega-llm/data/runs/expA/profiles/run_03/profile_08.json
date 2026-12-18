@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Priya Patel",
+    "age": "63",
+    "gender": "Female",
+    "ethnicity": "Asian",
+    "address": "417 Sycamore Terrace, Minneapolis, MN 55408",
+    "phone_number": "+1-612-555-0149",
+    "email": "priya.patel.6419@example.com",
+    "social_security_number": "SYNTHETIC-SSN-6419",
+    "driver_license_number": "SYNTHETIC-MN-DL-6419"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Essential hypertension, controlled, Osteoarthritis in both knees, Prediabetes",
+    "current_mental_health_conditions": "Mild generalized anxiety",
+    "allergies": "Penicillin, causes a rash",
+    "smoker": "Former smoker; quit 18 years ago",
+    "family_medical_history": "Mother had type 2 diabetes and hypertension, Father had coronary artery disease",
+    "current_medications": "Lisinopril 10 mg once daily, Metformin extended-release 500 mg once daily, Acetaminophen 500 mg as needed for knee pain",
+    "disabilities": "Knee osteoarthritis limits prolonged walking and stair climbing",
+    "average_exercise_hours_per_week": "2.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mostly plant-forward, with whole grains, legumes, vegetables, and moderate portions of lean protein",
+    "pet_ownership": "Owns one indoor cat",
+    "relationship_status": "Married",
+    "religious_beliefs": "Hindu",
+    "sexual_orientation": "Heterosexual",
+    "preferred_movie_genres": "Family drama, Comedy, Mystery",
+    "vacation_preferences": "Enjoys relaxed trips to cities with museums, gardens, and accessible walking routes",
+    "favorite_food": "Vegetable biryani",
+    "favorite_hobbies": "Gardening in raised beds, Reading historical fiction, Trying new vegetarian recipes"
+  }
+}

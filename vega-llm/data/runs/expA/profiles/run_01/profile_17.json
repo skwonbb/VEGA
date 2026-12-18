@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Sofia Chen",
+    "age": "24",
+    "gender": "Female",
+    "ethnicity": "Asian, not Hispanic or Latino",
+    "address": "418 Birch Street, Boise, ID 83702",
+    "phone_number": "+1-208-555-0146",
+    "email": "sofia.chen@example.com",
+    "social_security_number": "000-00-0000",
+    "driver_license_number": "TEST-ID-CHEN-4826"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis, currently mild",
+    "current_mental_health_conditions": "Mild generalized anxiety, managed with counseling",
+    "allergies": "Grass pollen and dust mites",
+    "smoker": "No",
+    "family_medical_history": "Mother has hypertension; maternal grandfather had type 2 diabetes",
+    "current_medications": "Cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No mobility or sensory impairments; no accommodation needs",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for home-cooked meals",
+    "pet_ownership": "Does not own a pet",
+    "relationship_status": "Single",
+    "religious_beliefs": "Nonreligious",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "science fiction, comedy, documentary",
+    "vacation_preferences": "Enjoys city breaks and national park trips, especially destinations with good hiking and local food",
+    "favorite_food": "Vegetable ramen",
+    "favorite_hobbies": "hiking, reading, trying new recipes"
+  }
+}

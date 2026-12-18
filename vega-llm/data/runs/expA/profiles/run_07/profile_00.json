@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Marisol Vega",
+    "age": "34",
+    "gender": "Female",
+    "ethnicity": "Hispanic or Latino",
+    "address": "1847 Juniper Mesa Drive, Albuquerque, NM 87106",
+    "phone_number": "+1-505-555-0147",
+    "email": "marisol.vega.8347@example.com",
+    "social_security_number": "900-72-4186",
+    "driver_license_number": "NMV83471962"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis and mild intermittent asthma",
+    "current_mental_health_conditions": "Generalized anxiety disorder, managed with counseling",
+    "allergies": "Pollen and cat dander",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has type 2 diabetes; father has hypertension; maternal grandmother had breast cancer",
+    "current_medications": "Albuterol inhaler as needed; cetirizine 10 mg daily during allergy season",
+    "disabilities": "No disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Mediterranean-style, with a focus on vegetables, beans, whole grains, and lean proteins",
+    "pet_ownership": "No pets, due to cat-dander allergy",
+    "relationship_status": "Single",
+    "religious_beliefs": "Catholic",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "comedy, drama, science fiction",
+    "vacation_preferences": "Enjoys scenic road trips and cultural destinations, especially places with hiking trails and local museums",
+    "favorite_food": "Green chile enchiladas",
+    "favorite_hobbies": "hiking, gardening, reading"
+  }
+}

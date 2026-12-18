@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Elena Park",
+    "age": "49",
+    "gender": "Female",
+    "ethnicity": "White, not Hispanic or Latino",
+    "address": "Fictional 2683 Birch Hollow Lane, Burlington, VT 05401",
+    "phone_number": "+1-802-555-0146",
+    "email": "elena.park.4916@example.com",
+    "social_security_number": "SYNTHETIC-SSN-4916",
+    "driver_license_number": "SYNTHETIC-VT-4916"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Mild hypertension, controlled with medication",
+    "current_mental_health_conditions": "Generalized anxiety disorder, managed with therapy",
+    "allergies": "Seasonal pollen allergy",
+    "smoker": "No; never smoked",
+    "family_medical_history": "Mother has type 2 diabetes; father has coronary artery disease",
+    "current_medications": "Lisinopril 10 mg daily; cetirizine 10 mg as needed during allergy season",
+    "disabilities": "No known disabilities",
+    "average_exercise_hours_per_week": "3"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with an emphasis on vegetables and whole grains",
+    "pet_ownership": "Has one adopted cat",
+    "relationship_status": "Divorced",
+    "religious_beliefs": "No religious affiliation; appreciates spiritual practices centered on nature",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Drama, Mystery, Documentary",
+    "vacation_preferences": "Enjoys quiet, scenic trips with hiking, lakeside walks, and visits to small towns",
+    "favorite_food": "Mushroom and spinach risotto",
+    "favorite_hobbies": "Gardening, Reading historical fiction, Walking local trails"
+  }
+}

@@ -1,0 +1,435 @@
+# host aarch64 Neoverse-N1
+AWS Graviton2 AWS Graviton2 CPU @ 2.5GHz 4 cpus, rapidsnark 9f2d959d6a100869c11b40cdb6a58447f4a41ace
+1c1g s_26_5 warmup snarkjs 5.12 260396 4.90 0.21 0 {"witness_ms":444.615473,"prove_ms":4486.756548,"verify_ms":62.374609,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 1 snarkjs 5.23 260296 5.02 0.20 0 {"witness_ms":442.162541,"prove_ms":4590.608371,"verify_ms":61.831448,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 2 snarkjs 5.26 262300 5.07 0.19 0 {"witness_ms":444.584179,"prove_ms":4626.145816,"verify_ms":61.688964,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 3 snarkjs 5.25 263640 5.06 0.19 0 {"witness_ms":445.951282,"prove_ms":4615.319334,"verify_ms":62.198656,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 4 snarkjs 5.18 261860 4.97 0.20 0 {"witness_ms":446.986197,"prove_ms":4542.271576,"verify_ms":61.963003,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 5 snarkjs 5.13 261764 4.91 0.21 0 {"witness_ms":434.818407,"prove_ms":4503.258722,"verify_ms":61.659337,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 6 snarkjs 5.13 264276 4.93 0.20 0 {"witness_ms":448.24988,"prove_ms":4483.786638,"verify_ms":66.746527,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 7 snarkjs 5.12 260620 4.90 0.22 0 {"witness_ms":434.148123,"prove_ms":4498.305163,"verify_ms":61.967917,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 8 snarkjs 5.13 261208 4.94 0.19 0 {"witness_ms":428.889356,"prove_ms":4516.005232,"verify_ms":61.429532,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 9 snarkjs 5.14 263348 4.92 0.21 0 {"witness_ms":434.156511,"prove_ms":4515.549506,"verify_ms":61.66288,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 10 snarkjs 5.15 259896 4.94 0.20 0 {"witness_ms":437.103889,"prove_ms":4524.882401,"verify_ms":61.164758,"proof_json_bytes":727,"public_json_bytes":169,"ok":true}
+1c1g s_26_5 snarkjs container_exit=0
+1c1g s_26_5 warmup rapidsnark W 0.83 151880 0.72 0.10 0 P 0.85 11792 0.85 0.00 0 proof_json_bytes=706 ok=true
+1c1g s_26_5 1 rapidsnark W 0.80 152048 0.70 0.09 0 P 0.85 12000 0.85 0.00 0 proof_json_bytes=707 ok=true
+1c1g s_26_5 2 rapidsnark W 0.79 152156 0.68 0.10 0 P 0.85 11756 0.85 0.00 0 proof_json_bytes=708 ok=true
+1c1g s_26_5 3 rapidsnark W 0.80 151860 0.70 0.10 0 P 0.85 11736 0.85 0.00 0 proof_json_bytes=708 ok=true
+1c1g s_26_5 4 rapidsnark W 0.80 149580 0.70 0.10 0 P 0.85 11796 0.85 0.00 0 proof_json_bytes=706 ok=true
+1c1g s_26_5 5 rapidsnark W 0.78 151836 0.70 0.08 0 P 0.85 11740 0.85 0.00 0 proof_json_bytes=705 ok=true
+1c1g s_26_5 6 rapidsnark W 0.79 149616 0.70 0.09 0 P 0.85 11732 0.85 0.00 0 proof_json_bytes=706 ok=true
+1c1g s_26_5 7 rapidsnark W 0.80 151868 0.70 0.09 0 P 0.85 11808 0.84 0.00 0 proof_json_bytes=711 ok=true
+1c1g s_26_5 8 rapidsnark W 0.80 151892 0.70 0.09 0 P 0.85 11740 0.85 0.00 0 proof_json_bytes=707 ok=true
+1c1g s_26_5 9 rapidsnark W 0.79 152068 0.70 0.09 0 P 0.85 11792 0.85 0.00 0 proof_json_bytes=709 ok=true
+1c1g s_26_5 10 rapidsnark W 0.80 152108 0.71 0.08 0 P 0.85 11728 0.84 0.00 0 proof_json_bytes=709 ok=true
+1c1g s_26_5 rapidsnark container_exit=0
+1c1g t_7_1 warmup snarkjs 3.17 246716 3.03 0.13 0 {"witness_ms":301.09139,"prove_ms":2678.600341,"verify_ms":62.485698,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 1 snarkjs 3.15 248304 3.00 0.15 0 {"witness_ms":300.604115,"prove_ms":2664.484275,"verify_ms":61.390696,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 2 snarkjs 3.16 247988 3.01 0.15 0 {"witness_ms":301.511258,"prove_ms":2672.659932,"verify_ms":62.223172,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 3 snarkjs 3.17 247680 3.03 0.14 0 {"witness_ms":301.081659,"prove_ms":2685.058498,"verify_ms":61.7454,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 4 snarkjs 3.16 246840 3.01 0.15 0 {"witness_ms":301.215518,"prove_ms":2668.545486,"verify_ms":63.14264,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 5 snarkjs 3.23 248116 3.08 0.14 0 {"witness_ms":304.302959,"prove_ms":2731.256752,"verify_ms":61.958451,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 6 snarkjs 3.17 247700 3.01 0.15 0 {"witness_ms":299.052964,"prove_ms":2683.821556,"verify_ms":61.029761,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 7 snarkjs 3.17 248284 3.00 0.16 0 {"witness_ms":300.669562,"prove_ms":2675.468652,"verify_ms":62.828787,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 8 snarkjs 3.22 246400 3.04 0.17 0 {"witness_ms":308.910696,"prove_ms":2716.845094,"verify_ms":62.627792,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 9 snarkjs 3.17 248008 3.03 0.14 0 {"witness_ms":300.454332,"prove_ms":2680.551796,"verify_ms":62.10544,"proof_json_bytes":726,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 10 snarkjs 3.21 245812 3.06 0.14 0 {"witness_ms":306.920572,"prove_ms":2708.498505,"verify_ms":63.392267,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g t_7_1 snarkjs container_exit=0
+1c1g t_7_1 warmup rapidsnark W 0.46 85688 0.40 0.06 0 P 0.49 8040 0.49 0.00 0 proof_json_bytes=706 ok=true
+1c1g t_7_1 1 rapidsnark W 0.44 83648 0.40 0.04 0 P 0.50 8104 0.50 0.00 0 proof_json_bytes=709 ok=true
+1c1g t_7_1 2 rapidsnark W 0.46 85436 0.39 0.06 0 P 0.49 8040 0.49 0.00 0 proof_json_bytes=705 ok=true
+1c1g t_7_1 3 rapidsnark W 0.45 83524 0.39 0.05 0 P 0.49 8160 0.48 0.00 0 proof_json_bytes=705 ok=true
+1c1g t_7_1 4 rapidsnark W 0.45 83328 0.39 0.06 0 P 0.49 8108 0.48 0.00 0 proof_json_bytes=705 ok=true
+1c1g t_7_1 5 rapidsnark W 0.45 83632 0.38 0.06 0 P 0.49 8044 0.48 0.00 0 proof_json_bytes=706 ok=true
+1c1g t_7_1 6 rapidsnark W 0.45 85440 0.38 0.06 0 P 0.49 8172 0.49 0.00 0 proof_json_bytes=709 ok=true
+1c1g t_7_1 7 rapidsnark W 0.45 85564 0.39 0.06 0 P 0.49 8172 0.49 0.00 0 proof_json_bytes=708 ok=true
+1c1g t_7_1 8 rapidsnark W 0.45 83624 0.38 0.06 0 P 0.49 8092 0.48 0.00 0 proof_json_bytes=709 ok=true
+1c1g t_7_1 9 rapidsnark W 0.45 85664 0.39 0.05 0 P 0.49 8044 0.49 0.00 0 proof_json_bytes=707 ok=true
+1c1g t_7_1 10 rapidsnark W 0.45 83580 0.39 0.05 0 P 0.49 8100 0.48 0.00 0 proof_json_bytes=707 ok=true
+1c1g t_7_1 rapidsnark container_exit=0
+1c1g t_24_1 warmup snarkjs 6.07 283432 5.84 0.23 0 {"witness_ms":460.720592,"prove_ms":5411.716973,"verify_ms":62.947027,"proof_json_bytes":718,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 1 snarkjs 6.11 282716 5.86 0.25 0 {"witness_ms":473.64828,"prove_ms":5442.370176,"verify_ms":62.078869,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 2 snarkjs 6.06 283544 5.85 0.21 0 {"witness_ms":461.27814,"prove_ms":5409.175218,"verify_ms":61.724518,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 3 snarkjs 6.08 280352 5.84 0.24 0 {"witness_ms":470.301953,"prove_ms":5416.867037,"verify_ms":62.086656,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 4 snarkjs 5.98 280612 5.75 0.22 0 {"witness_ms":468.072671,"prove_ms":5320.163739,"verify_ms":62.249879,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 5 snarkjs 5.98 283380 5.77 0.21 0 {"witness_ms":465.120612,"prove_ms":5328.410067,"verify_ms":62.16512,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 6 snarkjs 5.96 279848 5.72 0.23 0 {"witness_ms":458.061225,"prove_ms":5308.772363,"verify_ms":61.807831,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 7 snarkjs 5.98 282052 5.77 0.20 0 {"witness_ms":459.967173,"prove_ms":5324.217278,"verify_ms":61.791906,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 8 snarkjs 5.99 281512 5.76 0.23 0 {"witness_ms":462.635016,"prove_ms":5335.359627,"verify_ms":61.983251,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 9 snarkjs 5.98 279816 5.76 0.22 0 {"witness_ms":462.786418,"prove_ms":5331.246407,"verify_ms":62.246271,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 10 snarkjs 6.03 283880 5.80 0.23 0 {"witness_ms":466.426263,"prove_ms":5371.056507,"verify_ms":62.453239,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+1c1g t_24_1 snarkjs container_exit=0
+1c1g t_24_1 warmup rapidsnark W 0.83 147112 0.72 0.10 0 P 0.97 15816 0.96 0.00 0 proof_json_bytes=707 ok=true
+1c1g t_24_1 1 rapidsnark W 0.82 146848 0.73 0.09 0 P 0.97 15808 0.97 0.00 0 proof_json_bytes=708 ok=true
+1c1g t_24_1 2 rapidsnark W 0.77 151424 0.68 0.08 0 P 0.97 15820 0.96 0.00 0 proof_json_bytes=706 ok=true
+1c1g t_24_1 3 rapidsnark W 0.77 151108 0.67 0.10 0 P 0.97 15808 0.96 0.00 0 proof_json_bytes=708 ok=true
+1c1g t_24_1 4 rapidsnark W 0.77 147156 0.67 0.09 0 P 0.97 15808 0.96 0.00 0 proof_json_bytes=707 ok=true
+1c1g t_24_1 5 rapidsnark W 0.76 151268 0.65 0.10 0 P 0.96 15808 0.96 0.00 0 proof_json_bytes=708 ok=true
+1c1g t_24_1 6 rapidsnark W 0.77 149324 0.67 0.09 0 P 0.97 15820 0.96 0.00 0 proof_json_bytes=708 ok=true
+1c1g t_24_1 7 rapidsnark W 0.77 151072 0.67 0.09 0 P 0.97 15808 0.96 0.00 0 proof_json_bytes=706 ok=true
+1c1g t_24_1 8 rapidsnark W 0.76 149144 0.66 0.09 0 P 0.96 15816 0.96 0.00 0 proof_json_bytes=706 ok=true
+1c1g t_24_1 9 rapidsnark W 0.75 142908 0.66 0.09 0 P 0.96 15808 0.96 0.00 0 proof_json_bytes=705 ok=true
+1c1g t_24_1 10 rapidsnark W 0.77 149488 0.67 0.10 0 P 0.97 15820 0.96 0.00 0 proof_json_bytes=704 ok=true
+1c1g t_24_1 rapidsnark container_exit=0
+1c1g t_168_1 warmup snarkjs 21.55 491948 21.02 0.53 0 {"witness_ms":1584.846226,"prove_ms":19757.257007,"verify_ms":62.895204,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 1 snarkjs 21.71 545652 21.19 0.51 0 {"witness_ms":1578.396103,"prove_ms":19919.801061,"verify_ms":63.648615,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 2 snarkjs 21.51 471084 20.98 0.52 0 {"witness_ms":1570.307116,"prove_ms":19734.420362,"verify_ms":66.295069,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 3 snarkjs 21.76 512732 21.22 0.53 0 {"witness_ms":1609.851254,"prove_ms":19931.277001,"verify_ms":63.616114,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 4 snarkjs 21.75 560516 21.20 0.54 0 {"witness_ms":1594.081094,"prove_ms":19937.367543,"verify_ms":63.472548,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 5 snarkjs 21.60 534364 21.04 0.55 0 {"witness_ms":1589.611814,"prove_ms":19801.969728,"verify_ms":65.689152,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 6 snarkjs 21.63 490864 21.07 0.55 0 {"witness_ms":1583.606273,"prove_ms":19830.52867,"verify_ms":65.431524,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 7 snarkjs 21.88 479180 21.35 0.52 0 {"witness_ms":1594.350858,"prove_ms":20068.200841,"verify_ms":63.730142,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 8 snarkjs 21.72 485044 21.20 0.51 0 {"witness_ms":1601.861571,"prove_ms":19901.030334,"verify_ms":63.478437,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 9 snarkjs 21.34 535720 20.85 0.49 0 {"witness_ms":1569.979322,"prove_ms":19564.231835,"verify_ms":64.781909,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 10 snarkjs 21.51 537640 21.01 0.49 0 {"witness_ms":1562.537982,"prove_ms":19735.581443,"verify_ms":63.550808,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+1c1g t_168_1 snarkjs container_exit=0
+1c1g t_168_1 warmup rapidsnark W 4.10 227308 3.93 0.16 0 P 3.11 65020 3.08 0.02 0 proof_json_bytes=702 ok=true
+1c1g t_168_1 1 rapidsnark W 4.02 226912 3.86 0.16 0 P 3.12 65012 3.10 0.01 0 proof_json_bytes=707 ok=true
+1c1g t_168_1 2 rapidsnark W 4.19 226216 4.04 0.15 0 P 3.13 65020 3.11 0.02 0 proof_json_bytes=709 ok=true
+1c1g t_168_1 3 rapidsnark W 4.28 223028 4.12 0.16 0 P 3.15 65020 3.12 0.02 0 proof_json_bytes=707 ok=true
+1c1g t_168_1 4 rapidsnark W 4.40 226464 4.23 0.17 0 P 3.13 65008 3.11 0.01 0 proof_json_bytes=706 ok=true
+1c1g t_168_1 5 rapidsnark W 4.24 222084 4.07 0.16 0 P 3.11 65004 3.09 0.01 0 proof_json_bytes=704 ok=true
+1c1g t_168_1 6 rapidsnark W 4.13 227096 3.98 0.14 0 P 3.12 65004 3.10 0.02 0 proof_json_bytes=704 ok=true
+1c1g t_168_1 7 rapidsnark W 4.16 225104 4.01 0.15 0 P 3.15 65008 3.12 0.03 0 proof_json_bytes=704 ok=true
+1c1g t_168_1 8 rapidsnark W 4.31 227284 4.13 0.17 0 P 3.13 65004 3.11 0.01 0 proof_json_bytes=708 ok=true
+1c1g t_168_1 9 rapidsnark W 4.09 225220 3.91 0.17 0 P 3.12 65020 3.10 0.01 0 proof_json_bytes=706 ok=true
+1c1g t_168_1 10 rapidsnark W 4.36 227072 4.19 0.17 0 P 3.15 65016 3.13 0.02 0 proof_json_bytes=709 ok=true
+1c1g t_168_1 rapidsnark container_exit=0
+1c1g e3_rq3 warmup snarkjs 38.16 789476 37.46 0.69 0 {"witness_ms":3212.98468,"prove_ms":34707.103605,"verify_ms":66.172087,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 1 snarkjs 38.22 733172 37.51 0.71 0 {"witness_ms":3175.771046,"prove_ms":34818.32582,"verify_ms":66.681779,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 2 snarkjs 38.29 820820 37.55 0.73 0 {"witness_ms":3206.47417,"prove_ms":34840.839285,"verify_ms":67.462553,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 3 snarkjs 38.48 766196 37.76 0.72 0 {"witness_ms":3212.198152,"prove_ms":35026.662973,"verify_ms":71.406002,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 4 snarkjs 38.21 763464 37.47 0.73 0 {"witness_ms":3235.888806,"prove_ms":34744.239435,"verify_ms":65.947987,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 5 snarkjs 38.05 761476 37.31 0.72 0 {"witness_ms":3145.274695,"prove_ms":34671.77142,"verify_ms":66.585187,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 6 snarkjs 37.98 774596 37.34 0.63 0 {"witness_ms":3136.917137,"prove_ms":34606.247675,"verify_ms":66.438758,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 7 snarkjs 37.99 784892 37.30 0.68 0 {"witness_ms":3128.851168,"prove_ms":34623.829494,"verify_ms":66.940523,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 8 snarkjs 37.93 823008 37.29 0.63 0 {"witness_ms":3200.754253,"prove_ms":34497.730966,"verify_ms":65.837085,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 9 snarkjs 37.99 761748 37.33 0.66 0 {"witness_ms":3130.127394,"prove_ms":34633.043749,"verify_ms":66.25359,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 10 snarkjs 37.94 755432 37.24 0.69 0 {"witness_ms":3137.166393,"prove_ms":34567.022971,"verify_ms":70.329108,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+1c1g e3_rq3 snarkjs container_exit=0
+1c1g e3_rq3 warmup rapidsnark W 4.40 243624 4.22 0.18 0 P 6.87 117400 6.83 0.03 0 proof_json_bytes=710 ok=true
+1c1g e3_rq3 1 rapidsnark W 4.40 246840 4.22 0.17 0 P 6.87 117400 6.83 0.03 0 proof_json_bytes=707 ok=true
+1c1g e3_rq3 2 rapidsnark W 4.39 246608 4.22 0.17 0 P 6.87 117388 6.85 0.01 0 proof_json_bytes=707 ok=true
+1c1g e3_rq3 3 rapidsnark W 4.41 240876 4.24 0.17 0 P 6.87 117384 6.85 0.01 0 proof_json_bytes=707 ok=true
+1c1g e3_rq3 4 rapidsnark W 4.39 246508 4.23 0.15 0 P 6.88 117384 6.85 0.02 0 proof_json_bytes=706 ok=true
+1c1g e3_rq3 5 rapidsnark W 4.41 245100 4.26 0.15 0 P 6.86 117400 6.83 0.02 0 proof_json_bytes=708 ok=true
+1c1g e3_rq3 6 rapidsnark W 4.39 242596 4.22 0.16 0 P 6.88 117400 6.83 0.04 0 proof_json_bytes=708 ok=true
+1c1g e3_rq3 7 rapidsnark W 4.38 245752 4.21 0.16 0 P 6.87 117400 6.84 0.02 0 proof_json_bytes=709 ok=true
+1c1g e3_rq3 8 rapidsnark W 4.38 245284 4.22 0.15 0 P 6.87 117400 6.83 0.03 0 proof_json_bytes=708 ok=true
+1c1g e3_rq3 9 rapidsnark W 4.39 246556 4.24 0.15 0 P 6.88 117388 6.85 0.02 0 proof_json_bytes=705 ok=true
+1c1g e3_rq3 10 rapidsnark W 4.40 246156 4.23 0.16 0 P 6.86 117384 6.84 0.02 0 proof_json_bytes=706 ok=true
+1c1g e3_rq3 rapidsnark container_exit=0
+1c1g t_336_4 warmup snarkjs 33.96 1082900 33.18 0.77 0 
+1c1g t_336_4 1 snarkjs 33.84 1082812 33.06 0.78 0 
+1c1g t_336_4 2 snarkjs 34.15 1082896 33.38 0.77 0 
+1c1g t_336_4 3 snarkjs 33.99 1082832 33.18 0.80 0 
+1c1g t_336_4 4 snarkjs 33.96 1082740 33.11 0.84 0 
+1c1g t_336_4 5 snarkjs 34.06 1082864 33.23 0.82 0 
+1c1g t_336_4 6 snarkjs 33.90 1082860 33.10 0.79 0 
+1c1g t_336_4 7 snarkjs 34.06 1082916 33.23 0.82 0 
+1c1g t_336_4 8 snarkjs 34.30 1082832 33.45 0.84 0 
+1c1g t_336_4 9 snarkjs 34.05 1083064 33.19 0.85 0 
+1c1g t_336_4 10 snarkjs 34.10 1082908 33.27 0.82 0 
+1c1g t_336_4 snarkjs container_exit=0
+1c1g t_336_4 warmup rapidsnark W 5.18 270664 4.98 0.20 0 P 15.66 304236 15.58 0.07 0 proof_json_bytes=708 ok=true
+1c1g t_336_4 1 rapidsnark W 5.14 269492 4.94 0.19 0 P 15.62 304228 15.54 0.07 0 proof_json_bytes=707 ok=true
+1c1g t_336_4 2 rapidsnark W 5.23 271372 5.01 0.20 0 P 15.71 304240 15.64 0.07 0 proof_json_bytes=709 ok=true
+1c1g t_336_4 3 rapidsnark W 5.25 270284 5.06 0.17 0 P 15.71 304236 15.63 0.07 0 proof_json_bytes=706 ok=true
+1c1g t_336_4 4 rapidsnark W 5.39 271768 5.16 0.21 0 P 15.65 304304 15.56 0.08 0 proof_json_bytes=708 ok=true
+1c1g t_336_4 5 rapidsnark W 5.17 271504 4.92 0.23 0 P 15.73 304236 15.66 0.07 0 proof_json_bytes=705 ok=true
+1c1g t_336_4 6 rapidsnark W 5.39 271144 5.17 0.21 0 P 15.81 304240 15.73 0.07 0 proof_json_bytes=705 ok=true
+1c1g t_336_4 7 rapidsnark W 5.35 272416 5.12 0.21 0 P 15.56 304240 15.49 0.07 0 proof_json_bytes=709 ok=true
+1c1g t_336_4 8 rapidsnark W 5.22 271736 4.99 0.21 0 P 15.63 304300 15.54 0.08 0 proof_json_bytes=706 ok=true
+1c1g t_336_4 9 rapidsnark W 5.15 273012 4.94 0.20 0 P 15.64 304304 15.54 0.09 0 proof_json_bytes=708 ok=true
+1c1g t_336_4 10 rapidsnark W 5.16 272804 4.94 0.21 0 P 15.57 304228 15.49 0.08 0 proof_json_bytes=708 ok=true
+1c1g t_336_4 rapidsnark container_exit=0
+2c2g s_26_5 warmup snarkjs 3.14 267968 4.97 0.22 0 {"witness_ms":331.515207,"prove_ms":2648.59828,"verify_ms":39.7025,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 1 snarkjs 3.14 268236 4.99 0.22 0 {"witness_ms":333.819747,"prove_ms":2643.655304,"verify_ms":38.808846,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 2 snarkjs 3.12 270692 4.96 0.22 0 {"witness_ms":334.703579,"prove_ms":2620.528711,"verify_ms":40.333374,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 3 snarkjs 3.10 271344 4.96 0.21 0 {"witness_ms":329.027556,"prove_ms":2616.277103,"verify_ms":38.901057,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 4 snarkjs 3.12 269604 4.96 0.23 0 {"witness_ms":331.815334,"prove_ms":2631.170973,"verify_ms":39.201286,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 5 snarkjs 3.15 267696 5.00 0.20 0 {"witness_ms":332.138414,"prove_ms":2652.991807,"verify_ms":40.432765,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 6 snarkjs 3.12 267108 4.96 0.23 0 {"witness_ms":329.331239,"prove_ms":2632.782256,"verify_ms":38.937857,"proof_json_bytes":727,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 7 snarkjs 3.12 273308 4.94 0.23 0 {"witness_ms":332.256783,"prove_ms":2627.75324,"verify_ms":38.547617,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 8 snarkjs 3.14 274352 4.96 0.24 0 {"witness_ms":333.460266,"prove_ms":2645.12227,"verify_ms":38.710934,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 9 snarkjs 3.14 273360 4.99 0.22 0 {"witness_ms":330.988996,"prove_ms":2647.112264,"verify_ms":39.289319,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 10 snarkjs 3.12 271976 4.96 0.23 0 {"witness_ms":329.930449,"prove_ms":2630.13463,"verify_ms":41.251284,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g s_26_5 snarkjs container_exit=0
+2c2g s_26_5 warmup rapidsnark W 0.68 152340 0.70 0.10 0 P 0.43 11760 0.85 0.01 0 proof_json_bytes=706 ok=true
+2c2g s_26_5 1 rapidsnark W 0.67 152228 0.71 0.08 0 P 0.43 11620 0.85 0.00 0 proof_json_bytes=709 ok=true
+2c2g s_26_5 2 rapidsnark W 0.67 146816 0.70 0.09 0 P 0.44 11716 0.85 0.00 0 proof_json_bytes=710 ok=true
+2c2g s_26_5 3 rapidsnark W 0.67 152200 0.69 0.10 0 P 0.43 11708 0.84 0.00 0 proof_json_bytes=707 ok=true
+2c2g s_26_5 4 rapidsnark W 0.67 151868 0.70 0.09 0 P 0.43 11768 0.85 0.00 0 proof_json_bytes=708 ok=true
+2c2g s_26_5 5 rapidsnark W 0.66 152176 0.70 0.08 0 P 0.43 11732 0.85 0.00 0 proof_json_bytes=703 ok=true
+2c2g s_26_5 6 rapidsnark W 0.67 152456 0.69 0.09 0 P 0.44 11516 0.85 0.00 0 proof_json_bytes=705 ok=true
+2c2g s_26_5 7 rapidsnark W 0.67 149724 0.70 0.09 0 P 0.43 11820 0.84 0.00 0 proof_json_bytes=707 ok=true
+2c2g s_26_5 8 rapidsnark W 0.68 151928 0.69 0.10 0 P 0.44 11748 0.85 0.00 0 proof_json_bytes=707 ok=true
+2c2g s_26_5 9 rapidsnark W 0.66 151824 0.69 0.10 0 P 0.44 11776 0.85 0.00 0 proof_json_bytes=707 ok=true
+2c2g s_26_5 10 rapidsnark W 0.68 152380 0.70 0.09 0 P 0.44 11796 0.85 0.00 0 proof_json_bytes=707 ok=true
+2c2g s_26_5 rapidsnark container_exit=0
+2c2g t_7_1 warmup snarkjs 1.98 254756 3.04 0.17 0 {"witness_ms":251.933155,"prove_ms":1561.297757,"verify_ms":41.769912,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 1 snarkjs 1.95 256856 3.02 0.18 0 {"witness_ms":249.853094,"prove_ms":1543.289454,"verify_ms":40.936861,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 2 snarkjs 1.97 255032 3.06 0.15 0 {"witness_ms":251.223011,"prove_ms":1558.332849,"verify_ms":41.529001,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 3 snarkjs 1.97 255276 3.06 0.17 0 {"witness_ms":252.481623,"prove_ms":1551.472496,"verify_ms":45.619438,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 4 snarkjs 1.97 257748 3.03 0.17 0 {"witness_ms":248.935618,"prove_ms":1562.164337,"verify_ms":41.918002,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 5 snarkjs 1.96 251016 3.05 0.16 0 {"witness_ms":249.267133,"prove_ms":1553.090186,"verify_ms":41.323591,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 6 snarkjs 1.98 259808 3.06 0.17 0 {"witness_ms":253.692318,"prove_ms":1565.428961,"verify_ms":40.249915,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 7 snarkjs 1.98 256024 3.04 0.17 0 {"witness_ms":252.631212,"prove_ms":1561.864388,"verify_ms":42.654156,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 8 snarkjs 1.97 259784 3.05 0.17 0 {"witness_ms":256.361251,"prove_ms":1554.139567,"verify_ms":42.069618,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 9 snarkjs 1.95 254360 3.05 0.15 0 {"witness_ms":251.113404,"prove_ms":1539.77454,"verify_ms":40.186112,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 10 snarkjs 1.95 253688 3.02 0.17 0 {"witness_ms":247.221041,"prove_ms":1547.454683,"verify_ms":41.435593,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g t_7_1 snarkjs container_exit=0
+2c2g t_7_1 warmup rapidsnark W 0.39 85824 0.40 0.05 0 P 0.25 8032 0.49 0.00 0 proof_json_bytes=706 ok=true
+2c2g t_7_1 1 rapidsnark W 0.38 85792 0.39 0.05 0 P 0.25 8040 0.49 0.00 0 proof_json_bytes=707 ok=true
+2c2g t_7_1 2 rapidsnark W 0.38 87432 0.39 0.05 0 P 0.25 8024 0.49 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_7_1 3 rapidsnark W 0.38 87596 0.38 0.06 0 P 0.25 8044 0.49 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_7_1 4 rapidsnark W 0.38 87272 0.38 0.05 0 P 0.25 8108 0.49 0.00 0 proof_json_bytes=709 ok=true
+2c2g t_7_1 5 rapidsnark W 0.38 85636 0.39 0.05 0 P 0.25 7852 0.49 0.00 0 proof_json_bytes=709 ok=true
+2c2g t_7_1 6 rapidsnark W 0.38 87812 0.39 0.05 0 P 0.25 8040 0.48 0.00 0 proof_json_bytes=707 ok=true
+2c2g t_7_1 7 rapidsnark W 0.38 85628 0.38 0.06 0 P 0.25 8108 0.48 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_7_1 8 rapidsnark W 0.38 87944 0.39 0.05 0 P 0.26 8128 0.49 0.00 0 proof_json_bytes=709 ok=true
+2c2g t_7_1 9 rapidsnark W 0.38 83976 0.38 0.05 0 P 0.26 8044 0.49 0.00 0 proof_json_bytes=710 ok=true
+2c2g t_7_1 10 rapidsnark W 0.38 83816 0.40 0.04 0 P 0.26 8172 0.49 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_7_1 rapidsnark container_exit=0
+2c2g t_24_1 warmup snarkjs 3.51 293188 5.80 0.22 0 {"witness_ms":302.562784,"prove_ms":3048.15417,"verify_ms":39.528139,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 1 snarkjs 3.53 287092 5.80 0.22 0 {"witness_ms":301.054577,"prove_ms":3062.089283,"verify_ms":40.502853,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 2 snarkjs 3.51 292964 5.78 0.24 0 {"witness_ms":302.132299,"prove_ms":3049.240816,"verify_ms":39.10731,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 3 snarkjs 3.54 294020 5.81 0.22 0 {"witness_ms":307.110942,"prove_ms":3073.973498,"verify_ms":40.479328,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 4 snarkjs 3.50 292928 5.79 0.23 0 {"witness_ms":301.952351,"prove_ms":3040.238862,"verify_ms":39.744223,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 5 snarkjs 3.51 295384 5.79 0.23 0 {"witness_ms":304.30686,"prove_ms":3044.624474,"verify_ms":39.860992,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 6 snarkjs 3.52 292780 5.80 0.21 0 {"witness_ms":300.731776,"prove_ms":3061.479562,"verify_ms":39.610453,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 7 snarkjs 3.56 293912 5.79 0.24 0 {"witness_ms":306.040096,"prove_ms":3087.404354,"verify_ms":39.454054,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 8 snarkjs 3.54 296220 5.82 0.24 0 {"witness_ms":302.890075,"prove_ms":3068.935892,"verify_ms":42.340114,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 9 snarkjs 3.51 331048 5.78 0.24 0 {"witness_ms":303.31494,"prove_ms":3044.184289,"verify_ms":40.140617,"proof_json_bytes":720,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 10 snarkjs 3.55 295968 5.82 0.25 0 {"witness_ms":306.171781,"prove_ms":3075.467749,"verify_ms":39.624395,"proof_json_bytes":720,"public_json_bytes":169,"ok":true}
+2c2g t_24_1 snarkjs container_exit=0
+2c2g t_24_1 warmup rapidsnark W 0.60 151484 0.67 0.09 0 P 0.49 15780 0.96 0.00 0 proof_json_bytes=707 ok=true
+2c2g t_24_1 1 rapidsnark W 0.59 151312 0.66 0.08 0 P 0.49 15772 0.96 0.01 0 proof_json_bytes=710 ok=true
+2c2g t_24_1 2 rapidsnark W 0.60 151376 0.66 0.09 0 P 0.49 15756 0.96 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_24_1 3 rapidsnark W 0.60 151408 0.66 0.09 0 P 0.49 15784 0.96 0.00 0 proof_json_bytes=706 ok=true
+2c2g t_24_1 4 rapidsnark W 0.59 151296 0.65 0.09 0 P 0.49 15708 0.96 0.00 0 proof_json_bytes=709 ok=true
+2c2g t_24_1 5 rapidsnark W 0.58 151376 0.63 0.10 0 P 0.49 15788 0.96 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_24_1 6 rapidsnark W 0.60 151252 0.64 0.11 0 P 0.49 15740 0.96 0.00 0 proof_json_bytes=706 ok=true
+2c2g t_24_1 7 rapidsnark W 0.59 151412 0.65 0.08 0 P 0.49 15792 0.96 0.00 0 proof_json_bytes=706 ok=true
+2c2g t_24_1 8 rapidsnark W 0.61 147272 0.65 0.11 0 P 0.50 15860 0.98 0.00 0 proof_json_bytes=706 ok=true
+2c2g t_24_1 9 rapidsnark W 0.60 151320 0.67 0.08 0 P 0.49 15768 0.96 0.00 0 proof_json_bytes=708 ok=true
+2c2g t_24_1 10 rapidsnark W 0.60 151252 0.65 0.10 0 P 0.50 15820 0.95 0.01 0 proof_json_bytes=707 ok=true
+2c2g t_24_1 rapidsnark container_exit=0
+2c2g t_168_1 warmup snarkjs 11.82 490748 20.93 0.44 0 {"witness_ms":647.98281,"prove_ms":10991.490474,"verify_ms":38.630916,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 1 snarkjs 11.84 479388 20.99 0.45 0 {"witness_ms":759.542394,"prove_ms":10906.724,"verify_ms":41.507245,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 2 snarkjs 12.04 476976 21.22 0.46 0 {"witness_ms":545.343136,"prove_ms":11312.543093,"verify_ms":40.636287,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 3 snarkjs 11.86 481824 20.96 0.47 0 {"witness_ms":537.062773,"prove_ms":11144.630231,"verify_ms":41.043277,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 4 snarkjs 11.87 542760 21.03 0.41 0 {"witness_ms":543.422262,"prove_ms":11143.88621,"verify_ms":42.149132,"proof_json_bytes":726,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 5 snarkjs 11.86 522296 20.99 0.47 0 {"witness_ms":777.469396,"prove_ms":10901.939258,"verify_ms":41.338834,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 6 snarkjs 11.89 485204 21.02 0.45 0 {"witness_ms":549.718091,"prove_ms":11159.469797,"verify_ms":40.79858,"proof_json_bytes":726,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 7 snarkjs 11.83 528680 20.91 0.48 0 {"witness_ms":544.898454,"prove_ms":11110.450964,"verify_ms":40.673352,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 8 snarkjs 11.85 514444 20.91 0.46 0 {"witness_ms":542.166439,"prove_ms":11125.50926,"verify_ms":42.785681,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 9 snarkjs 11.83 533544 20.98 0.45 0 {"witness_ms":768.201967,"prove_ms":10878.382598,"verify_ms":40.220814,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 10 snarkjs 11.83 515348 20.93 0.49 0 {"witness_ms":542.862751,"prove_ms":11113.459734,"verify_ms":40.215311,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g t_168_1 snarkjs container_exit=0
+2c2g t_168_1 warmup rapidsnark W 2.10 227656 3.73 0.15 0 P 1.57 64972 3.08 0.01 0 proof_json_bytes=708 ok=true
+2c2g t_168_1 1 rapidsnark W 2.10 226472 3.72 0.15 0 P 1.56 64956 3.08 0.01 0 proof_json_bytes=711 ok=true
+2c2g t_168_1 2 rapidsnark W 2.10 228200 3.68 0.17 0 P 1.56 64760 3.08 0.01 0 proof_json_bytes=706 ok=true
+2c2g t_168_1 3 rapidsnark W 2.08 221444 3.67 0.16 0 P 1.57 64932 3.07 0.02 0 proof_json_bytes=706 ok=true
+2c2g t_168_1 4 rapidsnark W 2.11 227512 3.73 0.15 0 P 1.57 64932 3.08 0.01 0 proof_json_bytes=705 ok=true
+2c2g t_168_1 5 rapidsnark W 2.08 225344 3.69 0.15 0 P 1.57 64976 3.07 0.02 0 proof_json_bytes=705 ok=true
+2c2g t_168_1 6 rapidsnark W 2.10 225768 3.70 0.15 0 P 1.56 64912 3.08 0.01 0 proof_json_bytes=706 ok=true
+2c2g t_168_1 7 rapidsnark W 2.10 227672 3.70 0.16 0 P 1.57 64776 3.08 0.02 0 proof_json_bytes=707 ok=true
+2c2g t_168_1 8 rapidsnark W 2.09 227288 3.70 0.14 0 P 1.58 64916 3.10 0.01 0 proof_json_bytes=708 ok=true
+2c2g t_168_1 9 rapidsnark W 2.09 227092 3.69 0.15 0 P 1.56 64836 3.08 0.01 0 proof_json_bytes=707 ok=true
+2c2g t_168_1 10 rapidsnark W 2.07 224160 3.66 0.16 0 P 1.56 64824 3.07 0.02 0 proof_json_bytes=706 ok=true
+2c2g t_168_1 rapidsnark container_exit=0
+2c2g e3_rq3 warmup snarkjs 21.18 737480 37.64 0.62 0 {"witness_ms":1419.470041,"prove_ms":19567.964264,"verify_ms":43.596778,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 1 snarkjs 21.12 800660 37.50 0.70 0 {"witness_ms":1122.96341,"prove_ms":19789.868926,"verify_ms":43.165028,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 2 snarkjs 21.21 739112 37.65 0.70 0 {"witness_ms":1427.831578,"prove_ms":19592.005742,"verify_ms":44.753299,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 3 snarkjs 21.14 737468 37.54 0.65 0 {"witness_ms":1061.011985,"prove_ms":19880.240068,"verify_ms":42.741451,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 4 snarkjs 21.16 776232 37.58 0.67 0 {"witness_ms":1008.311487,"prove_ms":19958.306887,"verify_ms":42.079299,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 5 snarkjs 21.22 754144 37.71 0.64 0 {"witness_ms":995.858929,"prove_ms":20034.161698,"verify_ms":45.019898,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 6 snarkjs 21.32 764144 37.65 0.68 0 {"witness_ms":1080.848347,"prove_ms":20038.630243,"verify_ms":44.905508,"proof_json_bytes":719,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 7 snarkjs 21.35 728604 37.88 0.65 0 {"witness_ms":1448.085692,"prove_ms":19703.063414,"verify_ms":47.342053,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 8 snarkjs 21.27 708196 37.75 0.73 0 {"witness_ms":1061.65896,"prove_ms":20008.332089,"verify_ms":45.4751,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 9 snarkjs 21.17 761224 37.60 0.66 0 {"witness_ms":1031.011938,"prove_ms":19944.687636,"verify_ms":45.404836,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 10 snarkjs 21.12 757624 37.53 0.69 0 {"witness_ms":1075.661521,"prove_ms":19855.341636,"verify_ms":44.79536,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g e3_rq3 snarkjs container_exit=0
+2c2g e3_rq3 warmup rapidsnark W 2.31 246948 4.05 0.20 0 P 3.46 117304 6.81 0.03 0 proof_json_bytes=707 ok=true
+2c2g e3_rq3 1 rapidsnark W 2.30 241524 4.08 0.15 0 P 3.47 117224 6.82 0.03 0 proof_json_bytes=709 ok=true
+2c2g e3_rq3 2 rapidsnark W 2.33 245988 4.10 0.17 0 P 3.47 117272 6.83 0.03 0 proof_json_bytes=708 ok=true
+2c2g e3_rq3 3 rapidsnark W 2.33 249312 4.13 0.16 0 P 3.46 117312 6.81 0.03 0 proof_json_bytes=709 ok=true
+2c2g e3_rq3 4 rapidsnark W 2.34 246372 4.13 0.16 0 P 3.46 117340 6.81 0.04 0 proof_json_bytes=707 ok=true
+2c2g e3_rq3 5 rapidsnark W 2.33 243488 4.12 0.18 0 P 3.47 117376 6.82 0.03 0 proof_json_bytes=707 ok=true
+2c2g e3_rq3 6 rapidsnark W 2.33 247028 4.09 0.20 0 P 3.47 117252 6.80 0.05 0 proof_json_bytes=705 ok=true
+2c2g e3_rq3 7 rapidsnark W 2.32 241680 4.10 0.17 0 P 3.46 117236 6.81 0.03 0 proof_json_bytes=711 ok=true
+2c2g e3_rq3 8 rapidsnark W 2.30 246764 4.06 0.17 0 P 3.46 117332 6.81 0.04 0 proof_json_bytes=704 ok=true
+2c2g e3_rq3 9 rapidsnark W 2.29 242224 4.03 0.19 0 P 3.46 117372 6.81 0.03 0 proof_json_bytes=710 ok=true
+2c2g e3_rq3 10 rapidsnark W 2.32 246972 4.08 0.17 0 P 3.46 117408 6.82 0.03 0 proof_json_bytes=710 ok=true
+2c2g e3_rq3 rapidsnark container_exit=0
+2c2g t_336_4 warmup snarkjs 47.95 1569424 83.07 3.79 0 {"witness_ms":2109.045955,"prove_ms":45581.74086,"verify_ms":43.095611,"proof_json_bytes":726,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 1 snarkjs 48.61 1653468 83.72 3.90 0 {"witness_ms":2424.526115,"prove_ms":45933.145453,"verify_ms":40.482188,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 2 snarkjs 47.95 1742480 83.14 3.63 0 {"witness_ms":2098.2632,"prove_ms":45593.23249,"verify_ms":41.154158,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 3 snarkjs 47.78 1692448 83.02 3.42 0 {"witness_ms":1755.324763,"prove_ms":45778.027766,"verify_ms":41.409186,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 4 snarkjs 47.29 1692216 83.20 3.70 0 {"witness_ms":2109.053497,"prove_ms":44923.345351,"verify_ms":43.3448,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 5 snarkjs 47.33 1610764 83.14 3.90 0 {"witness_ms":1812.827481,"prove_ms":45251.96196,"verify_ms":43.839584,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 6 snarkjs 47.06 1737388 83.10 3.29 0 {"witness_ms":1755.823754,"prove_ms":45040.048415,"verify_ms":41.606832,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 7 snarkjs 48.02 1588556 83.34 4.00 0 {"witness_ms":1767.626918,"prove_ms":46000.302637,"verify_ms":42.807796,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 8 snarkjs 47.60 1640568 83.13 3.77 0 {"witness_ms":1744.890826,"prove_ms":45596.048305,"verify_ms":43.28561,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 9 snarkjs 47.31 1750328 83.38 3.43 0 {"witness_ms":2107.546579,"prove_ms":44941.04165,"verify_ms":42.59976,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 10 snarkjs 48.20 1598564 83.26 3.74 0 {"witness_ms":1686.107065,"prove_ms":46255.946194,"verify_ms":42.274729,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+2c2g t_336_4 snarkjs container_exit=0
+2c2g t_336_4 warmup rapidsnark W 2.87 275636 4.82 0.20 0 P 7.80 304072 15.43 0.06 0 proof_json_bytes=708 ok=true
+2c2g t_336_4 1 rapidsnark W 2.88 274264 4.78 0.20 0 P 7.83 304152 15.47 0.09 0 proof_json_bytes=707 ok=true
+2c2g t_336_4 2 rapidsnark W 2.93 276960 4.93 0.20 0 P 7.88 304284 15.53 0.11 0 proof_json_bytes=707 ok=true
+2c2g t_336_4 3 rapidsnark W 2.91 275236 4.86 0.20 0 P 7.90 304160 15.61 0.09 0 proof_json_bytes=706 ok=true
+2c2g t_336_4 4 rapidsnark W 2.93 273136 4.87 0.23 0 P 7.71 304036 15.23 0.09 0 proof_json_bytes=706 ok=true
+2c2g t_336_4 5 rapidsnark W 2.87 275192 4.78 0.20 0 P 7.74 304116 15.30 0.09 0 proof_json_bytes=710 ok=true
+2c2g t_336_4 6 rapidsnark W 2.85 274516 4.77 0.21 0 P 7.79 304180 15.38 0.09 0 proof_json_bytes=707 ok=true
+2c2g t_336_4 7 rapidsnark W 2.86 276672 4.81 0.18 0 P 7.75 304100 15.31 0.08 0 proof_json_bytes=706 ok=true
+2c2g t_336_4 8 rapidsnark W 2.88 272644 4.77 0.22 0 P 7.78 304216 15.37 0.09 0 proof_json_bytes=707 ok=true
+2c2g t_336_4 9 rapidsnark W 2.86 274656 4.78 0.20 0 P 7.80 303996 15.39 0.09 0 proof_json_bytes=705 ok=true
+2c2g t_336_4 10 rapidsnark W 2.90 274388 4.85 0.19 0 P 7.82 304216 15.46 0.08 0 proof_json_bytes=707 ok=true
+2c2g t_336_4 rapidsnark container_exit=0
+4c4g s_26_5 warmup snarkjs 2.22 272584 4.96 0.21 0 {"witness_ms":321.842559,"prove_ms":1750.729039,"verify_ms":26.309691,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 1 snarkjs 2.24 271212 4.94 0.24 0 {"witness_ms":317.735719,"prove_ms":1772.20385,"verify_ms":27.448263,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 2 snarkjs 2.23 271660 4.94 0.23 0 {"witness_ms":319.482322,"prove_ms":1765.092057,"verify_ms":26.776846,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 3 snarkjs 2.23 274340 4.96 0.22 0 {"witness_ms":320.38263,"prove_ms":1761.436373,"verify_ms":27.011589,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 4 snarkjs 2.23 271392 4.96 0.22 0 {"witness_ms":317.549083,"prove_ms":1761.982069,"verify_ms":26.689518,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 5 snarkjs 2.26 270032 4.99 0.23 0 {"witness_ms":324.129335,"prove_ms":1784.90688,"verify_ms":28.205489,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 6 snarkjs 2.22 271896 4.95 0.23 0 {"witness_ms":317.702464,"prove_ms":1756.841322,"verify_ms":27.217598,"proof_json_bytes":720,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 7 snarkjs 2.23 272680 4.95 0.24 0 {"witness_ms":318.635519,"prove_ms":1766.650653,"verify_ms":26.56754,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 8 snarkjs 2.23 270028 4.98 0.22 0 {"witness_ms":319.219147,"prove_ms":1758.028511,"verify_ms":26.459928,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 9 snarkjs 2.21 272864 4.93 0.23 0 {"witness_ms":317.722894,"prove_ms":1746.676633,"verify_ms":26.490879,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 10 snarkjs 2.23 272032 4.98 0.21 0 {"witness_ms":318.977947,"prove_ms":1760.473677,"verify_ms":26.499527,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+4c4g s_26_5 snarkjs container_exit=0
+4c4g s_26_5 warmup rapidsnark W 0.64 151548 0.68 0.10 0 P 0.24 11736 0.87 0.00 0 proof_json_bytes=706 ok=true
+4c4g s_26_5 1 rapidsnark W 0.66 151860 0.71 0.10 0 P 0.24 11500 0.85 0.00 0 proof_json_bytes=706 ok=true
+4c4g s_26_5 2 rapidsnark W 0.66 151580 0.70 0.10 0 P 0.24 11472 0.85 0.00 0 proof_json_bytes=705 ok=true
+4c4g s_26_5 3 rapidsnark W 0.64 151324 0.69 0.09 0 P 0.24 11512 0.85 0.00 0 proof_json_bytes=709 ok=true
+4c4g s_26_5 4 rapidsnark W 0.64 151300 0.68 0.10 0 P 0.24 11428 0.84 0.01 0 proof_json_bytes=709 ok=true
+4c4g s_26_5 5 rapidsnark W 0.63 151660 0.67 0.10 0 P 0.24 11680 0.85 0.00 0 proof_json_bytes=708 ok=true
+4c4g s_26_5 6 rapidsnark W 0.65 149500 0.68 0.11 0 P 0.24 11484 0.85 0.00 0 proof_json_bytes=703 ok=true
+4c4g s_26_5 7 rapidsnark W 0.65 149100 0.71 0.09 0 P 0.24 11444 0.85 0.00 0 proof_json_bytes=708 ok=true
+4c4g s_26_5 8 rapidsnark W 0.66 147024 0.71 0.10 0 P 0.24 11532 0.84 0.01 0 proof_json_bytes=707 ok=true
+4c4g s_26_5 9 rapidsnark W 0.66 149464 0.70 0.10 0 P 0.24 11484 0.84 0.01 0 proof_json_bytes=709 ok=true
+4c4g s_26_5 10 rapidsnark W 0.64 151644 0.70 0.08 0 P 0.24 11400 0.85 0.00 0 proof_json_bytes=704 ok=true
+4c4g s_26_5 rapidsnark container_exit=0
+4c4g t_7_1 warmup snarkjs 1.46 256032 3.07 0.18 0 {"witness_ms":248.713598,"prove_ms":1055.251845,"verify_ms":29.584752,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 1 snarkjs 1.44 258316 3.05 0.18 0 {"witness_ms":245.669374,"prove_ms":1045.668067,"verify_ms":30.579807,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 2 snarkjs 1.45 260256 3.06 0.17 0 {"witness_ms":246.736453,"prove_ms":1051.115286,"verify_ms":31.483028,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 3 snarkjs 1.45 253080 3.04 0.20 0 {"witness_ms":245.951025,"prove_ms":1051.055232,"verify_ms":28.612977,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 4 snarkjs 1.44 259800 3.04 0.20 0 {"witness_ms":243.331815,"prove_ms":1041.968502,"verify_ms":31.490659,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 5 snarkjs 1.43 257648 3.06 0.16 0 {"witness_ms":241.401203,"prove_ms":1037.300655,"verify_ms":28.570408,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 6 snarkjs 1.43 254648 3.04 0.18 0 {"witness_ms":243.419824,"prove_ms":1044.643639,"verify_ms":26.704633,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 7 snarkjs 1.43 257528 3.04 0.18 0 {"witness_ms":240.568251,"prove_ms":1041.293787,"verify_ms":28.812691,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 8 snarkjs 1.42 257004 3.04 0.17 0 {"witness_ms":240.809369,"prove_ms":1038.239692,"verify_ms":30.840864,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 9 snarkjs 1.43 259512 3.04 0.17 0 {"witness_ms":243.230193,"prove_ms":1039.856825,"verify_ms":32.027633,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 10 snarkjs 1.42 258388 3.03 0.18 0 {"witness_ms":242.315969,"prove_ms":1035.616043,"verify_ms":29.200421,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+4c4g t_7_1 snarkjs container_exit=0
+4c4g t_7_1 warmup rapidsnark W 0.37 83212 0.37 0.08 0 P 0.14 7852 0.48 0.00 0 proof_json_bytes=707 ok=true
+4c4g t_7_1 1 rapidsnark W 0.37 87124 0.39 0.05 0 P 0.14 7852 0.49 0.00 0 proof_json_bytes=710 ok=true
+4c4g t_7_1 2 rapidsnark W 0.37 85472 0.39 0.06 0 P 0.14 7908 0.48 0.00 0 proof_json_bytes=708 ok=true
+4c4g t_7_1 3 rapidsnark W 0.37 85364 0.38 0.06 0 P 0.14 7852 0.49 0.00 0 proof_json_bytes=704 ok=true
+4c4g t_7_1 4 rapidsnark W 0.37 83448 0.38 0.07 0 P 0.14 7916 0.49 0.00 0 proof_json_bytes=710 ok=true
+4c4g t_7_1 5 rapidsnark W 0.37 85432 0.39 0.05 0 P 0.14 7720 0.49 0.00 0 proof_json_bytes=708 ok=true
+4c4g t_7_1 6 rapidsnark W 0.37 85132 0.39 0.05 0 P 0.14 8044 0.49 0.00 0 proof_json_bytes=709 ok=true
+4c4g t_7_1 7 rapidsnark W 0.37 82664 0.39 0.07 0 P 0.14 7980 0.48 0.01 0 proof_json_bytes=710 ok=true
+4c4g t_7_1 8 rapidsnark W 0.37 83064 0.38 0.06 0 P 0.14 7852 0.49 0.00 0 proof_json_bytes=708 ok=true
+4c4g t_7_1 9 rapidsnark W 0.37 83100 0.40 0.05 0 P 0.14 7724 0.48 0.00 0 proof_json_bytes=704 ok=true
+4c4g t_7_1 10 rapidsnark W 0.37 85428 0.39 0.05 0 P 0.14 7924 0.49 0.00 0 proof_json_bytes=709 ok=true
+4c4g t_7_1 rapidsnark container_exit=0
+4c4g t_24_1 warmup snarkjs 2.47 292420 5.82 0.23 0 {"witness_ms":294.851979,"prove_ms":2016.009452,"verify_ms":35.83129,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 1 snarkjs 2.48 290440 5.84 0.21 0 {"witness_ms":294.583619,"prove_ms":2030.317249,"verify_ms":35.159316,"proof_json_bytes":719,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 2 snarkjs 2.46 290844 5.80 0.24 0 {"witness_ms":292.505567,"prove_ms":2009.698446,"verify_ms":34.134239,"proof_json_bytes":721,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 3 snarkjs 2.46 291048 5.79 0.25 0 {"witness_ms":293.919481,"prove_ms":2008.441909,"verify_ms":32.935006,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 4 snarkjs 2.46 291900 5.77 0.27 0 {"witness_ms":294.73549,"prove_ms":2006.604375,"verify_ms":34.599844,"proof_json_bytes":722,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 5 snarkjs 2.44 285916 5.81 0.23 0 {"witness_ms":293.161992,"prove_ms":1995.275719,"verify_ms":32.345946,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 6 snarkjs 2.44 290360 5.80 0.23 0 {"witness_ms":295.219072,"prove_ms":1993.671264,"verify_ms":33.238935,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 7 snarkjs 2.46 293436 5.80 0.25 0 {"witness_ms":294.185757,"prove_ms":2004.784624,"verify_ms":35.238742,"proof_json_bytes":723,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 8 snarkjs 2.45 291676 5.80 0.24 0 {"witness_ms":295.814811,"prove_ms":2003.023761,"verify_ms":32.184386,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 9 snarkjs 2.43 289688 5.77 0.25 0 {"witness_ms":293.542743,"prove_ms":1994.291836,"verify_ms":27.116379,"proof_json_bytes":725,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 10 snarkjs 2.44 288516 5.78 0.25 0 {"witness_ms":295.031808,"prove_ms":1995.726214,"verify_ms":26.100952,"proof_json_bytes":724,"public_json_bytes":169,"ok":true}
+4c4g t_24_1 snarkjs container_exit=0
+4c4g t_24_1 warmup rapidsnark W 0.59 147560 0.69 0.09 0 P 0.27 15544 0.96 0.01 0 proof_json_bytes=706 ok=true
+4c4g t_24_1 1 rapidsnark W 0.56 151000 0.65 0.10 0 P 0.26 15756 0.96 0.00 0 proof_json_bytes=707 ok=true
+4c4g t_24_1 2 rapidsnark W 0.56 150704 0.65 0.10 0 P 0.26 15596 0.96 0.00 0 proof_json_bytes=710 ok=true
+4c4g t_24_1 3 rapidsnark W 0.56 150976 0.66 0.08 0 P 0.26 15720 0.96 0.01 0 proof_json_bytes=708 ok=true
+4c4g t_24_1 4 rapidsnark W 0.56 147780 0.66 0.09 0 P 0.26 15624 0.96 0.00 0 proof_json_bytes=704 ok=true
+4c4g t_24_1 5 rapidsnark W 0.56 151120 0.65 0.11 0 P 0.26 15592 0.96 0.00 0 proof_json_bytes=706 ok=true
+4c4g t_24_1 6 rapidsnark W 0.55 150872 0.65 0.09 0 P 0.26 15488 0.96 0.00 0 proof_json_bytes=707 ok=true
+4c4g t_24_1 7 rapidsnark W 0.56 151104 0.65 0.09 0 P 0.26 15632 0.95 0.01 0 proof_json_bytes=706 ok=true
+4c4g t_24_1 8 rapidsnark W 0.56 150772 0.63 0.11 0 P 0.26 15504 0.96 0.00 0 proof_json_bytes=703 ok=true
+4c4g t_24_1 9 rapidsnark W 0.55 148008 0.64 0.09 0 P 0.26 15692 0.96 0.00 0 proof_json_bytes=709 ok=true
+4c4g t_24_1 10 rapidsnark W 0.56 150636 0.65 0.10 0 P 0.26 15528 0.96 0.01 0 proof_json_bytes=706 ok=true
+4c4g t_24_1 rapidsnark container_exit=0
+4c4g t_168_1 warmup snarkjs 7.42 486604 20.81 0.44 0 {"witness_ms":534.155617,"prove_ms":6717.989573,"verify_ms":26.140049,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 1 snarkjs 7.41 520024 20.80 0.45 0 {"witness_ms":531.6073,"prove_ms":6708.039681,"verify_ms":28.819001,"proof_json_bytes":717,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 2 snarkjs 7.41 494196 20.84 0.42 0 {"witness_ms":537.831019,"prove_ms":6698.785038,"verify_ms":29.778716,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 3 snarkjs 7.43 553560 20.86 0.44 0 {"witness_ms":532.781195,"prove_ms":6724.286221,"verify_ms":26.694295,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 4 snarkjs 7.41 522168 20.83 0.44 0 {"witness_ms":535.928518,"prove_ms":6707.777392,"verify_ms":27.682038,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 5 snarkjs 7.43 517188 20.90 0.48 0 {"witness_ms":537.235542,"prove_ms":6727.439763,"verify_ms":26.287357,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 6 snarkjs 7.43 537752 20.89 0.48 0 {"witness_ms":537.741369,"prove_ms":6722.557662,"verify_ms":26.716826,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 7 snarkjs 7.47 509176 20.96 0.48 0 {"witness_ms":538.828872,"prove_ms":6761.040794,"verify_ms":26.041143,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 8 snarkjs 7.43 554304 20.93 0.47 0 {"witness_ms":539.838867,"prove_ms":6721.585714,"verify_ms":26.619397,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 9 snarkjs 7.40 552504 20.83 0.44 0 {"witness_ms":539.304725,"prove_ms":6694.791044,"verify_ms":26.238512,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 10 snarkjs 7.44 527528 20.87 0.45 0 {"witness_ms":561.538485,"prove_ms":6711.304083,"verify_ms":26.661588,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_168_1 snarkjs container_exit=0
+4c4g t_168_1 warmup rapidsnark W 1.27 225140 3.63 0.16 0 P 0.80 64808 3.07 0.02 0 proof_json_bytes=708 ok=true
+4c4g t_168_1 1 rapidsnark W 1.26 226336 3.64 0.15 0 P 0.79 64708 3.06 0.02 0 proof_json_bytes=705 ok=true
+4c4g t_168_1 2 rapidsnark W 1.27 223508 3.65 0.15 0 P 0.79 64596 3.06 0.02 0 proof_json_bytes=706 ok=true
+4c4g t_168_1 3 rapidsnark W 1.27 225576 3.66 0.17 0 P 0.79 64600 3.07 0.01 0 proof_json_bytes=705 ok=true
+4c4g t_168_1 4 rapidsnark W 1.27 226368 3.63 0.16 0 P 0.79 64620 3.07 0.02 0 proof_json_bytes=705 ok=true
+4c4g t_168_1 5 rapidsnark W 1.27 224056 3.68 0.14 0 P 0.79 64732 3.07 0.01 0 proof_json_bytes=709 ok=true
+4c4g t_168_1 6 rapidsnark W 1.27 224140 3.67 0.16 0 P 0.79 64780 3.07 0.01 0 proof_json_bytes=705 ok=true
+4c4g t_168_1 7 rapidsnark W 1.28 225928 3.67 0.15 0 P 0.79 64516 3.07 0.02 0 proof_json_bytes=705 ok=true
+4c4g t_168_1 8 rapidsnark W 1.27 222600 3.67 0.14 0 P 0.79 64740 3.06 0.03 0 proof_json_bytes=707 ok=true
+4c4g t_168_1 9 rapidsnark W 1.28 225212 3.68 0.16 0 P 0.79 64672 3.07 0.01 0 proof_json_bytes=709 ok=true
+4c4g t_168_1 10 rapidsnark W 1.26 224660 3.64 0.15 0 P 0.79 64708 3.06 0.02 0 proof_json_bytes=709 ok=true
+4c4g t_168_1 rapidsnark container_exit=0
+4c4g e3_rq3 warmup snarkjs 12.89 752696 37.37 0.60 0 {"witness_ms":1004.845849,"prove_ms":11698.611694,"verify_ms":30.046026,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 1 snarkjs 12.85 803132 37.35 0.62 0 {"witness_ms":997.761125,"prove_ms":11662.958924,"verify_ms":26.844303,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 2 snarkjs 12.90 841572 37.40 0.59 0 {"witness_ms":999.328681,"prove_ms":11707.618627,"verify_ms":29.723313,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 3 snarkjs 12.95 753876 37.46 0.63 0 {"witness_ms":983.133334,"prove_ms":11784.830478,"verify_ms":30.167462,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 4 snarkjs 12.98 814320 37.49 0.67 0 {"witness_ms":1055.888668,"prove_ms":11735.976885,"verify_ms":27.900822,"proof_json_bytes":720,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 5 snarkjs 13.05 799464 37.45 0.64 0 {"witness_ms":1026.237765,"prove_ms":11836.241882,"verify_ms":26.826342,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 6 snarkjs 12.90 781116 37.39 0.61 0 {"witness_ms":1003.810638,"prove_ms":11709.308707,"verify_ms":27.137688,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 7 snarkjs 12.92 815196 37.39 0.65 0 {"witness_ms":948.248274,"prove_ms":11779.552803,"verify_ms":30.317331,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 8 snarkjs 12.99 830060 37.47 0.65 0 {"witness_ms":946.429267,"prove_ms":11855.92638,"verify_ms":29.197393,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 9 snarkjs 12.91 824008 37.40 0.62 0 {"witness_ms":982.643194,"prove_ms":11742.504167,"verify_ms":27.230867,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 10 snarkjs 12.91 804416 37.38 0.61 0 {"witness_ms":1004.444785,"prove_ms":11710.675758,"verify_ms":30.049595,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g e3_rq3 snarkjs container_exit=0
+4c4g e3_rq3 warmup rapidsnark W 1.40 245500 4.02 0.16 0 P 1.77 116996 6.79 0.03 0 proof_json_bytes=706 ok=true
+4c4g e3_rq3 1 rapidsnark W 1.38 245220 4.01 0.16 0 P 1.76 117024 6.79 0.03 0 proof_json_bytes=704 ok=true
+4c4g e3_rq3 2 rapidsnark W 1.38 243816 4.04 0.14 0 P 1.76 117056 6.80 0.02 0 proof_json_bytes=708 ok=true
+4c4g e3_rq3 3 rapidsnark W 1.39 243088 4.04 0.15 0 P 1.77 117144 6.80 0.03 0 proof_json_bytes=709 ok=true
+4c4g e3_rq3 4 rapidsnark W 1.39 246784 4.01 0.16 0 P 1.77 117172 6.81 0.03 0 proof_json_bytes=709 ok=true
+4c4g e3_rq3 5 rapidsnark W 1.41 245172 4.05 0.18 0 P 1.77 117080 6.80 0.03 0 proof_json_bytes=706 ok=true
+4c4g e3_rq3 6 rapidsnark W 1.40 246384 4.06 0.15 0 P 1.77 117212 6.81 0.02 0 proof_json_bytes=706 ok=true
+4c4g e3_rq3 7 rapidsnark W 1.40 246632 4.06 0.16 0 P 1.77 117132 6.81 0.02 0 proof_json_bytes=705 ok=true
+4c4g e3_rq3 8 rapidsnark W 1.39 247040 4.01 0.17 0 P 1.77 116976 6.81 0.03 0 proof_json_bytes=704 ok=true
+4c4g e3_rq3 9 rapidsnark W 1.40 245980 4.04 0.17 0 P 1.77 117084 6.80 0.02 0 proof_json_bytes=707 ok=true
+4c4g e3_rq3 10 rapidsnark W 1.39 243596 4.02 0.18 0 P 1.76 117156 6.80 0.02 0 proof_json_bytes=705 ok=true
+4c4g e3_rq3 rapidsnark container_exit=0
+4c4g t_336_4 warmup snarkjs 29.60 1716024 82.90 4.11 0 {"witness_ms":1568.896901,"prove_ms":27785.105384,"verify_ms":27.720865,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 1 snarkjs 29.38 1725024 82.77 3.85 0 {"witness_ms":1494.241462,"prove_ms":27645.890824,"verify_ms":27.539317,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 2 snarkjs 29.36 1687956 82.72 3.77 0 {"witness_ms":1533.674227,"prove_ms":27584.465224,"verify_ms":28.023539,"proof_json_bytes":725,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 3 snarkjs 29.30 1629356 82.72 3.77 0 {"witness_ms":1571.279351,"prove_ms":27487.642579,"verify_ms":27.631322,"proof_json_bytes":723,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 4 snarkjs 29.36 1715704 82.70 3.82 0 {"witness_ms":1589.961381,"prove_ms":27527.739357,"verify_ms":27.657069,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 5 snarkjs 29.52 1695772 82.92 3.92 0 {"witness_ms":1455.294105,"prove_ms":27823.442776,"verify_ms":27.925773,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 6 snarkjs 29.41 1671772 82.86 3.85 0 {"witness_ms":1426.168631,"prove_ms":27741.390281,"verify_ms":27.364332,"proof_json_bytes":721,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 7 snarkjs 29.49 1622856 82.93 3.89 0 {"witness_ms":1561.657593,"prove_ms":27688.798805,"verify_ms":30.215447,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 8 snarkjs 29.37 1580276 82.71 4.04 0 {"witness_ms":1479.261977,"prove_ms":27649.721032,"verify_ms":28.763919,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 9 snarkjs 29.62 1644780 83.01 4.04 0 {"witness_ms":1562.459537,"prove_ms":27821.10749,"verify_ms":27.938435,"proof_json_bytes":724,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 10 snarkjs 29.31 1684012 82.92 3.38 0 {"witness_ms":1594.24313,"prove_ms":27480.528335,"verify_ms":27.603177,"proof_json_bytes":722,"public_json_bytes":168,"ok":true}
+4c4g t_336_4 snarkjs container_exit=0
+4c4g t_336_4 warmup rapidsnark W 1.89 273096 4.78 0.18 0 P 3.89 304012 15.10 0.08 0 proof_json_bytes=703 ok=true
+4c4g t_336_4 1 rapidsnark W 1.90 271808 4.75 0.19 0 P 3.88 303804 15.09 0.08 0 proof_json_bytes=708 ok=true
+4c4g t_336_4 2 rapidsnark W 1.89 272688 4.69 0.21 0 P 3.95 303812 15.32 0.09 0 proof_json_bytes=705 ok=true
+4c4g t_336_4 3 rapidsnark W 1.96 271900 4.96 0.21 0 P 3.97 304012 15.43 0.09 0 proof_json_bytes=708 ok=true
+4c4g t_336_4 4 rapidsnark W 1.96 270740 4.95 0.19 0 P 3.90 303896 15.12 0.10 0 proof_json_bytes=706 ok=true
+4c4g t_336_4 5 rapidsnark W 1.92 271492 4.78 0.19 0 P 3.92 303880 15.23 0.08 0 proof_json_bytes=708 ok=true
+4c4g t_336_4 6 rapidsnark W 1.93 272364 4.86 0.21 0 P 3.98 303912 15.47 0.08 0 proof_json_bytes=705 ok=true
+4c4g t_336_4 7 rapidsnark W 1.96 272636 4.93 0.21 0 P 3.95 303820 15.31 0.08 0 proof_json_bytes=706 ok=true
+4c4g t_336_4 8 rapidsnark W 1.90 272016 4.77 0.17 0 P 3.87 303816 15.02 0.09 0 proof_json_bytes=708 ok=true
+4c4g t_336_4 9 rapidsnark W 1.95 266916 4.83 0.20 0 P 3.98 304056 15.44 0.08 0 proof_json_bytes=704 ok=true
+4c4g t_336_4 10 rapidsnark W 1.95 273616 4.93 0.19 0 P 3.98 303860 15.41 0.11 0 proof_json_bytes=709 ok=true
+4c4g t_336_4 rapidsnark container_exit=0
+# done 2026-12-17T05:41:09Z

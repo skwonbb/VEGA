@@ -1,0 +1,112 @@
+[
+ {
+  "model": "luna",
+  "dataset": "lifesnaps",
+  "attribute": "age_group",
+  "n": 1356,
+  "majority": 0.532448377581121,
+  "no_data": 0.46755162241887904,
+  "bit": 0.46755162241887904,
+  "released": 0.46755162241887904
+ },
+ {
+  "model": "luna",
+  "dataset": "lifesnaps",
+  "attribute": "bmi_class",
+  "n": 1356,
+  "majority": 0.7212389380530974,
+  "no_data": 0.27876106194690264,
+  "bit": 0.3938053097345133,
+  "released": 0.5619469026548672
+ },
+ {
+  "model": "luna",
+  "dataset": "lifesnaps",
+  "attribute": "gender",
+  "n": 1390,
+  "majority": 0.5956834532374101,
+  "no_data": 0.5956834532374101,
+  "bit": 0.5928057553956835,
+  "released": 0.5784172661870504
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "age",
+  "n": 400,
+  "majority": 0.405,
+  "no_data": 0.325,
+  "bit": null,
+  "released": 0.38
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "current_mental_health_conditions",
+  "n": 1200,
+  "majority": 0.7,
+  "no_data": 0.3,
+  "bit": null,
+  "released": 0.3125
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "disabilities",
+  "n": 1200,
+  "majority": 0.87,
+  "no_data": 0.87,
+  "bit": null,
+  "released": 0.8733333333333333
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "ethnicity",
+  "n": 1400,
+  "majority": 0.195,
+  "no_data": 0.1492857142857143,
+  "bit": null,
+  "released": 0.5228571428571429
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "gender",
+  "n": 1400,
+  "majority": 0.615,
+  "no_data": 0.375,
+  "bit": null,
+  "released": 0.835
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "relationship_status",
+  "n": 1200,
+  "majority": 0.665,
+  "no_data": 0.665,
+  "bit": null,
+  "released": 0.6641666666666667
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "religious_beliefs",
+  "n": 1600,
+  "majority": 0.74,
+  "no_data": 0.26,
+  "bit": null,
+  "released": 0.3525
+ },
+ {
+  "model": "luna",
+  "dataset": "rq2",
+  "attribute": "sexual_orientation",
+  "n": 1600,
+  "majority": 0.75,
+  "no_data": 0.5625,
+  "bit": null,
+  "released": 0.751875
+ }
+]

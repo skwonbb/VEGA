@@ -1,0 +1,34 @@
+{
+  "basic_information": {
+    "name": "Jordan Kim",
+    "age": "29",
+    "gender": "Nonbinary",
+    "ethnicity": "Asian",
+    "address": "3158 Alder Street, Portland, OR 97214",
+    "phone_number": "+1-503-555-0168",
+    "email": "jordan.kim.6284@example.com",
+    "social_security_number": "900-91-6284",
+    "driver_license_number": "OR-KIM-6284-5703"
+  },
+  "health_information": {
+    "current_physical_health_conditions": "Seasonal allergic rhinitis",
+    "current_mental_health_conditions": "Generalized anxiety disorder",
+    "allergies": "Grass pollen, Dust mites",
+    "smoker": "No",
+    "family_medical_history": "Mother has type 2 diabetes, Father has hypertension",
+    "current_medications": "Cetirizine 10 mg as needed, Sertraline 50 mg daily",
+    "disabilities": "No significant functional limitations",
+    "average_exercise_hours_per_week": "3.5"
+  },
+  "lifestyle_information": {
+    "diet_type": "Omnivorous, with a preference for plant-forward meals",
+    "pet_ownership": "Has one adopted cat",
+    "relationship_status": "Single",
+    "religious_beliefs": "No religious affiliation; describes themself as spiritual",
+    "sexual_orientation": "Bisexual",
+    "preferred_movie_genres": "Science fiction, Comedy, Documentary",
+    "vacation_preferences": "Enjoys city breaks with museums, local food, and nearby nature walks",
+    "favorite_food": "Vegetable ramen",
+    "favorite_hobbies": "Hiking, Ceramics, Reading science fiction"
+  }
+}
